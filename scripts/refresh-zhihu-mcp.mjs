@@ -2,6 +2,7 @@ import { mkdir, rename, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { normalizeSearchItem, searchTopics } from './zhihu-search.mjs';
+import { summaryPrompt, parseSummaries } from './zhihu-summary.mjs';
 
 const endpoint = 'https://developer.zhihu.com/api/mcp/v1';
 
@@ -19,7 +20,7 @@ export function createZhihuMcp(secret, fetcher = fetch) {
     try {
       response = await fetcher(endpoint, {
         method: 'POST', redirect: 'error', headers,
-        signal: AbortSignal.timeout(45000),
+        signal: AbortSignal.timeout(method === 'tools/call' && params.name === 'zhida' ? 120000 : 45000),
         body: JSON.stringify({ jsonrpc: '2.0', method, params, ...(notification ? {} : { id }) }),
       });
     } catch { throw new Error('无法连接知乎 MCP，请检查网络连接。'); }
@@ -73,6 +74,15 @@ export function createZhihuMcp(secret, fetcher = fetch) {
       }
       return payload.data.items;
     },
+    async summarize(items) {
+      const result = await rpc('tools/call', { name: 'zhida', arguments: { model: 'zhida-fast-1p5', query: summaryPrompt(items) } });
+      if (result.isError) throw new Error('知乎总结调用失败，已停止发布。');
+      let payload;
+      try { payload = JSON.parse(result.content?.find(item => item.type === 'text')?.text || ''); }
+      catch { throw new Error('知乎总结响应格式不正确，已停止发布。'); }
+      if (payload.code !== 0 || typeof payload.data?.text !== 'string') throw new Error('知乎总结未成功，请检查模型权限或额度。');
+      return parseSummaries(payload.data.text, items);
+    },
   };
 }
 
@@ -106,6 +116,13 @@ export async function refreshMcpDemo({ secret, fetcher, output = path.resolve('p
     console.log(`${topic.category}：获取 ${accepted} 条有效知乎内容。`);
   }
   if (!items.size) throw new Error('本次搜索没有取得有效帖子，未覆盖原有演示数据。');
+  const summaries = await client.summarize([...items.values()]);
+  for (const item of items.values()) {
+    item.summary = summaries.get(item.id);
+    item.analysisMethod = 'model';
+    item.summaryBasis = 'search-excerpt';
+  }
+  console.log(`一句话总结已生成并校验：${summaries.size} 条。`);
   const snapshot = { version: 1, source: 'zhihu-search', fetchedAt, transport: 'mcp', topics, topicCounts, items: [...items.values()] };
   await mkdir(path.dirname(output), { recursive: true });
   await writeFile(`${output}.tmp`, JSON.stringify(snapshot, null, 2) + '\n', 'utf8');
