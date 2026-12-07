@@ -1,0 +1,33 @@
+拾知 · 完整网页代码包
+
+内容：
+- app、components、lib：网页源代码与界面交互。
+- public、web：图片、图标、样式与脚本。
+- backend、db（如有）、app/api、app/auth：后端与账号授权实现。
+- dist-pages：已经构建好的静态网页，包含页面、JavaScript、CSS 和图片。
+- package.json、package-lock.json：依赖配置与锁定版本。
+- .github/workflows/pages.yml：GitHub Pages 发布工作流。
+- README.md：详细开发和部署说明。
+
+最快预览（无需安装 Node 依赖，但电脑需要 Python）：
+1. 进入本项目目录，在终端执行：
+   python -m http.server 8080 --directory dist-pages
+2. 浏览器打开：http://localhost:8080
+请使用本地服务器预览，直接双击 HTML 可能导致模块加载失败。
+
+修改与重新构建（推荐 Node.js 24）：
+   npm ci
+   npm run build:pages
+构建结果在 dist-pages，可以上传到静态托管服务。
+
+完整服务端版本：
+   npm ci
+   复制 .env.example 为 .env.local，按需填写配置
+   npm run db:local
+   npm run dev:next
+更多生产部署步骤见 README.md。
+
+功能范围：静态版本使用示例数据。真实知乎授权、收藏同步与数据库需要单独配置后端和应用凭证。
+本压缩包不包含 node_modules、真实密钥或用户数据库；首次开发需安装依赖。
+
+本次打包检查：18 项现有测试通过；静态 HTML/CSS 引用的本地资源文件均存在；ZIP 完整性检查通过。
