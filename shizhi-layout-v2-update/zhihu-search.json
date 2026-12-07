@@ -1,0 +1,850 @@
+{
+  "version": 1,
+  "source": "zhihu-search",
+  "fetchedAt": 1796640657844,
+  "transport": "mcp",
+  "topics": [
+    {
+      "category": "设计系统",
+      "count": 4,
+      "query": "UI设计 设计系统 设计规范",
+      "fallbackQueries": [
+        "UI设计 设计系统"
+      ]
+    },
+    {
+      "category": "组件设计",
+      "count": 15,
+      "query": "UI设计 组件设计 按钮 表单",
+      "fallbackQueries": [
+        "UI组件设计",
+        "UI设计 表单 按钮 组件库",
+        "移动端 UI 组件"
+      ]
+    },
+    {
+      "category": "交互与动效",
+      "count": 9,
+      "query": "UI设计 交互动效 微交互",
+      "fallbackQueries": [
+        "UI交互动效设计",
+        "界面设计 微交互"
+      ]
+    },
+    {
+      "category": "视觉设计",
+      "count": 10,
+      "query": "UI设计 视觉设计 排版 配色",
+      "fallbackQueries": [
+        "UI设计 字体 配色 布局",
+        "界面视觉设计"
+      ]
+    }
+  ],
+  "topicCounts": {
+    "设计系统": 4,
+    "组件设计": 15,
+    "交互与动效": 9,
+    "视觉设计": 10
+  },
+  "items": [
+    {
+      "id": "zhihu-Article--5280088312149263227",
+      "folder": "zhihu-public-search",
+      "title": "大厂UI设计规范详解:文字、色彩、圆角、布局、图标…(转) - 知乎",
+      "content": "大厂UI设计规范详解：文字、色彩、圆角、布局、图标… 一、设计规范综述 1.1 定义 作为一个B端产品，为了应对公司快速迭代开拓市场和一部分购买者的定制化需求，与此同时还要保障产品间的用户体验一致性，近年来设计规范这一解决方案不断升温，如Salesforce，antdesign等纷纷推出了自己的设计规范。文章源自菜鸟学院- https://www.http://cainiaoxueyuan.com/ui/22858.htmlhttps://www.http://cainiaoxueyuan.com/ui/22858.html 那么到底什么是设计规范呢？和设计语言、设计原则、组件库等有什么关系呢？文章源自菜鸟学院- https://www.http://cainiaoxueyuan.com/ui/22858.htmlhttps://www.http://cainiaoxueyuan.com/ui/22858.html 我认为的设计规范是以下的定义：设计规范由设计原则、设计语言和组件库构成，在设计原则的指导下使用设计语言和组件库创建体验一致的用户界面。文章源自菜鸟学院- https://www.http://cainiaoxueyuan.com/ui/22858.htmlhttps://www.http://cainiaoxueyuan.com/ui/22858.html 文章源自菜鸟学院- https://www.http://cainiaoxueyuan.com/ui/22858.htmlhttps://www.http://cainiaoxueyuan.com/ui/22858.html 设计原则：即整个设计规范所要遵循的全局规则，为设计提供方向指导。以下给出几个例子：文章源自菜鸟学院- https://www.http://cainiaoxueyuan.com/ui/22858.htmlhttps://www.http://cainiaoxueyuan.com/ui/22858.html 设计语言：包括色彩，文字、图标等。 组件库：分为基础组件（按钮，下拉列表等）及业务组件（商品模块）。 在做设计语言和组件库时，有一个基本原则是，少即是多(less is more)，用尽可能少的样式来实现设计目标，例如按钮提供三种尺寸即可，在适应不同场景需求的同时保证体验的一致性；另一方面，保持克制的设计规范可以进一步减少设计师的决策时间，提高设计效率。",
+      "summary": "设计规范由设计原则、设计语言和组件库构成，用于保障产品体验一致。",
+      "keywords": [
+        "UI设计",
+        "设计系统"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1737335579000,
+      "voteupCount": 63,
+      "commentCount": 4,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/669861422?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "大道无限",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-8570079170664599037",
+      "folder": "zhihu-public-search",
+      "title": "新版UI设计规范(完整版) - 知乎",
+      "content": "1.准备工作 设计工具 Sketch 精不精通Sketch，就看插件用的溜不溜，推荐个网站： sketch.cm/ 无论是学习Sketch，还是搜插件、找素材，都是Sketch使用者的优选项。 Sketch是OS X平台独占，需要下载Sketch可以到这个网站去下载。 这里推荐个Mac平台应用的下载网站，使用Mac的小伙伴可以去这里下： xclient.info/ 我个人是很推荐使用Sketch做UI设计的，软件本身已经提供了大量的IOS和Android系统设计资源，配合各类插件，几乎无所不能。 Photoshop 相比于Sketch来说，体型胖了点，在UI设计上略逊一筹。不过因为Sketch是OS X独占，所以因为平台限制的原因，用PS设计也没有问题。 我很久没用它做UI设计了，也没啥可推荐的了。 Adobe XD 全称为Adobe Experience Design；这是一款集原型、设计和交互于一体的小清新时代风格的设计软件。虽然有人说，Adobe XD将会是Skech的劲敌。然而在windows系统当中，Adobe XD的确是产品原型设计领域最顺手的设计软件。它使用简单，界面整洁，虽然之前一直使用的是Axure 8.0，但看来，Adobe XD在界面、素材以及设计操作上的确甩了Axure好几条街，至少它成功的吸引到了我。 做好版本管理、文件归档的工作 专业水平不仅体现在设计能力之上，优秀的管理能力也是重要的职业素养。 合理规划好设计版本，进行明确的文件归档工作，有助于提高设计师的工作效率。 这里不赘述了，每个人有自己的版本管理方式，不过目标只有一个：清晰高效。 2.关于手机的基础概念 这里的概念性内容不要强行记忆，理解即可，它是做移动UI设计的理论常识。 手机分辨率 手机屏幕的像素点数。比如750*1334、720*1280等等，细分还有物理分辨率和逻辑分辨率，这里不扩展讲解了，想了解自行百度吧。 手机分辨率牵扯到的就是工作时设计稿的尺寸，只要记住设计尺寸就可以了。 屏幕尺寸 手机对角线的物理尺寸，单位是英寸。IPhone 6/7/8的尺寸就是4.7英寸…… 屏幕尺寸和设计其实关系不大，主要是用来计算屏幕密度的。 屏幕密度(DPI或PPI) 每英寸的像素点数。简单理解就是屏幕密度越大，画面越逼真细腻。 下面是屏幕密度的计算方法，范例是5英寸，分辨率为1920*1080的手机： 屏幕密度牵扯最多的是安卓系统，安卓手机屏幕本身的密度种类非常多，这也是导致了安卓系统需要提供多套切图的原因。",
+      "summary": "做好UI设计规范需选对设计工具并重视版本管理与文件归档。",
+      "keywords": [
+        "UI设计",
+        "设计系统"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1668995213000,
+      "voteupCount": 305,
+      "commentCount": 12,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/42051577?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "壹念视觉",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-3261626093183836588",
+      "folder": "zhihu-public-search",
+      "title": "超全面的UI设计规范整理,你值得收藏! - 知乎",
+      "content": "举例：tabbar_icon_home_default@2x.png （对应中文：标签栏_图标_主页_默认@2x.png） 模块特有切图命名规则： 模块_类别_功能_状态@2x.png 举例：mail_icon_search_pressed@2x.png （对应的中文为：邮件_图标_搜索_ 默认@2x.png） 当然这两个例子都是比较基本的情况，有很多时候可能一个单词并不能清楚的描述功能，比如有两个名字相同的搜索图标，大小不一，那这种情况你就可以这样命名：mail_icon_search_big_default@2x.png，我们的原则就是清晰的表达出切片的具体内容并且没有重复的名称，希望大家能够活学活用。（大家要注意，命名中不能含有空格！） 常用英文单词表 如果所有命名都写为全称，名字就会特别长，所以我们可以将一些常用的英文单词进行缩写，减少工作成本与开发代码资源。至于怎么缩写，只要整个团队能够达成共识并且输出一份缩写清单，任何缩写规则都是可以的。 下面提供一些命名时常用的英文单词列表（有些是已经缩写过的，仅供参考） bg（backgrond 背景） nav（navbar 导航栏） tab（tabbar 标签栏） btn（button 按钮） img（image 图片） del（delete 删除） msg（message 提示信息） pop（pop up 弹出） icon（图标） selected（选中） disabled（不可点击） default（默认） pressed（按下） back（返回） edit（编辑） content（内容） left/center/right（左/中/右） logo（标识） login（登录） refresh（刷新） banner（广告） link（链接） user（用户） download（下载） note（注释） 有些人会觉得写这么多英文太麻烦，但其实为了自己专业能力的提高，这种规范的命名方式是必须要经历的过程，当你习惯了这样的命名方式后，你的成就感会油然而生。 10.设计稿标注 当界面设计定稿之后，设计师需要对界面进行标注给开发工程师在还原界面时进行参考。借助一些专业的标注工具有利于我们提高工作效率，常用的标注工具有Mark Man或PX Cook。在一份设计稿中需要标注的内容是文字的字号大小、粗细、颜色、不透明度；界面的背景颜色、不透明度；各个图标、列表、文字之间的间距。 界面标注的作用是给开发工程师提供参考，因此在标注之前需要和开发工程师进行沟通，了解他们的工作方式，标注完成之后宣讲你的注意事项，以更快捷高效的完成工作，并且最大限度的完成视觉高的还原。",
+      "summary": "UI切图命名应按模块、类别、功能、状态组织，并统一常用英文缩写。",
+      "keywords": [
+        "UI设计",
+        "设计系统"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1573528324000,
+      "voteupCount": 772,
+      "commentCount": 1,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/83455204?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "UI设计院",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Answer--1775129168905762582",
+      "folder": "zhihu-public-search",
+      "title": "UI设计有哪些规范? - 知乎",
+      "content": "业内确实有一些设计规范，遵循规范能够规避掉设计中的许多误区。先回答题主的问题，是否可以用“刷新icon”取决于这个icon样式是否与其他功能有冲突，比如说网络不好时的刷新操作和重新定位是两个功能，就不可以用同一个icon，应该使用“重新定位”特有的icon。题主提出这个问题说明已经对UI设计的细节进行了思考，再继续学习下去，就可以掌握深层的技能。下面是整理的工作中常用的UI设计规范，为了便于查阅，建议大家收藏，遇到问题可以对照这篇文章进行调整。 UI设计规范 1.屏幕像素与尺寸 由于手机屏幕的ppi值不断在增加，所以为了用同一个尺寸的设计稿适应不用的屏幕，我们可以用1倍、2倍、3倍这样的关系把所有的屏幕尺寸对应起来。 2.网格系统 将画面分成网格的形式，各个元素排列在网格线上，这种方式可以页面元素更整齐，让页面更加有一致性。 3.元素大小与间距 由于我们的拇指有一定的大小，所以图标的大小必须要让拇指有效点击，最小尺寸不能小于：48dp*48dp（Android规范推荐）。实际上，44dp-48pd之间的点击大小都是可以接受的。 4.色彩体系 每个界面会由一个主色和一个以上的辅色构成。 主色和辅色，应该以一个颜色为基础，延伸出一系列的变化色，以适应界面中不同的用色情况。 5.文字 文字的不同形态可以体现出内容的优先级，比如强调的内容我们会用粗体，以下给出IOS提供的苹果系统默认的英文字体尺寸和字重，设计的过程中可以参考。 为了适应文字在界面中不同的界面使用情况，我们应该设定不同的字号、字重、状态、颜色。 字号 Title 标题 24pt Headline 内容标题 20pt Subhead 副标题 16 pt Body 正文 14pt Callout 标注 12pt footnote 注脚 10pt caption 说明文字 10p 字重 regular 普通 light 细 medium 中等 bold 加粗 condensed 紧凑 italic 斜体 状态 正常 不可点 颜色 根据设计风格调整 6.界面组件整体介绍 Android与iOS的组件设计有异曲同工之处，为便于理解，这里综合两个终端的特点对组件整体做出介绍。 Iphone8的组件由： 导航栏 Nav bar 状态栏 Status bar 搜索栏 Search bar 选项栏 Tab bar ⼯具栏 Tool bar 以及内容区域组成 a）顶栏（Android）/导航栏(iOS)",
+      "summary": "UI设计应遵循屏幕适配、网格、点击尺寸、色彩、文字等常用规范。",
+      "keywords": [
+        "UI设计",
+        "设计系统"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1677552915000,
+      "voteupCount": 27,
+      "commentCount": 3,
+      "sourceUrl": "https://www.zhihu.com/question/32216660/answer/2541212638?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "知群",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--8633933269681515909",
+      "folder": "zhihu-public-search",
+      "title": "让 AI 学会审美,2026年 12 个最热门开源 UI 组件库 - 知乎",
+      "content": "前端开发到了 2026 年，组件库已经不是有没有的问题，而是选哪个最适合自己的问题。 现在用 Claude Code、Codex 做一个页面，速度确实快，但打开浏览器一看：熟悉的渐变背景、熟悉的圆角卡片、熟悉的三个功能介绍。 然后你开始提要求：高级一点、现代一点、别那么像 AI 做的，AI 改了半天，把蓝色换成紫色。 很多时候，问题出在一开始就没给它明确的设计基础，与其让 AI 凭感觉发挥，不如选好组件库，把按钮、表单、弹窗和交互规则先统一起来。 有人追求极致可控，有人需要开箱即用，有人要企业级稳定，有人只想要好看的动画…… 今天我整理了目前 GitHub 上热门、社区最活跃的 12 个开源 UI 组件库。 1. shadcn/ui 目前最火的组件库，没有之一。 GitHub： https://http://github.com/shadcn-ui/uihttps://http://github.com/shadcn-ui/ui 它不是传统意义上的“组件库”，而是一套可以完全复制到你项目里的组件代码。基于 Radix UI + Tailwind CSS，你可以随意修改任何样式和逻辑，没有任何黑盒。 适合场景：新项目、AI 辅助开发、想完全掌控代码的团队。 官网： http://http://ui.shadcn.comhttp://http://ui.shadcn.com 2. Ant Design 企业级应用的首选。 GitHub： https://http://github.com/ant-design/ant-designhttps://http://github.com/ant-design/ant-design 阿里出品，中文文档和社区支持都是顶级。表单、表格、数据展示能力极强，几乎是国内中后台项目的默认选择。 适合场景：中后台管理系统、数据密集型应用、企业级产品。 官网：ant.design 3. Material UI (MUI) 下载量常年稳居前列。 GitHub： https://http://github.com/mui/material-uihttps://http://github.com/mui/material-ui Google Material Design 的官方 React 实现，组件数量多、生态完善。MUI X 还有高级表格、图表等商业组件（核心完全免费）。 适合场景：需要完整设计体系、国际化、复杂数据展示的项目。",
+      "summary": "让AI生成界面更美观，关键是事先选定合适的开源UI组件库统一设计基础。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1792626616000,
+      "voteupCount": 17,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2096250476513833354?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "大模型爱好者社区",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--6850588392839749774",
+      "folder": "zhihu-public-search",
+      "title": "Mantine UI: 一个趁手的 React UI 库 - 知乎",
+      "content": "import { useEditor } from '@tiptap/react'; import { RichTextEditor } from '@mantine/tiptap'; function Demo() { const editor = useEditor({ extensions: [ // ... your extensions ], }); return ( ); } 5. 高性能 交互体验不仅仅是视觉和功能的流畅性，还包括性能的流畅性。Mantine 在性能优化上也下了功夫： ・使用 Virtual Scrolling 技术，在展示大数据量列表时减少 DOM 的渲染和更新； ・通过 Tree Shaking 减少打包体积，确保页面加载速度快。 此外，Mantine 将常用功能放在了 @mantine/core 中，将其它进阶功能做成了单独的包方便按需使用，这给了开发者非常大的灵活度： 丰富且可定制的组件 在实际项目开发中，一个优秀的 UI 组件库不仅需要提供丰富的组件类型，还必须允许开发者根据业务需求对组件进行灵活的定制。Mantine UI 的组件库涵盖了多种场景下的常用组件，从基础的表单输入到复杂的布局和交互工具都应有尽有，同时提供了高度的可定制性，让开发者能够快速实现自己的设计目标。 1. 丰富的组件类型 Mantine 提供了超过 100 种开箱即用的组件，涵盖了以下几大类： ・基础组件包括按钮（Button）、图标（Icon）、文本（Text）、标签（Badge）等。这些组件简单易用，可以满足大部分基础界面的开发需求。 ・表单组件提供了从输入框（TextInput）、单选框（Radio）、复选框（Checkbox）到复杂表单验证工具的全套支持。 ・数据展示组件提供了如表格（Table）、列表（List）、卡片（Card）等组件，能够有效展示复杂数据。 ・布局组件包括网格（Grid）、堆叠布局（Stack）、分割线（Divider）等，帮助开发者快速搭建响应式布局。 ・进阶组件提供了基于 Dayjs 的日期组件，基于 Recharts 的图形展示组件，基于 Tiptap 的富文本编辑器等进阶组件，能够在统一风格的前提下进一步拓展更多视觉表达场景。",
+      "summary": "Mantine UI以丰富可定制组件、按需打包和高性能优化提升React开发体验。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1738041759000,
+      "voteupCount": 6,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/15715763902?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "尚春",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--251382947151420748",
+      "folder": "zhihu-public-search",
+      "title": "Uiverse.io:让好界面真正属于每个人 - 知乎",
+      "content": "大家好，我是GhostAI 我最近逛到 Uiverse.io 这个网站时，忍不住多看了好一会儿。它让我想起当年做 MS-DOS 和 Windows 的早期岁月——那时候的目标就是把强大的计算工具，从少数专家手里交给普通人。今天，这个网站正在界面设计和开发领域做差不多的事情。 简单说，它是什么？ Uiverse.io 是目前全球最大的开源 UI 元素库，完全由社区推动。有好几千个现成的组件：按钮、卡片、表单、加载动画、切换开关等等。这些东西都用纯 CSS 或 Tailwind 写成，你可以一键复制代码，直接用在 HTML、React 项目里，甚至能导入 Figma。最重要的是，它完全免费，不管你是做个人小项目还是商业产品，都可以随便用、随便改。 很多人可能会觉得，这不过就是个方便抄代码的地方。但我看它的意义要深得多。 它真正厉害的地方，在于降低了做出好产品的门槛。 以前，要做一个现代感强、交互舒服的界面，你得花很多时间在细节上调 CSS，或者请专业设计师。 现在不一样了。 任何人，不管是刚学编程的年轻人，还是资源有限的小团队，都能直接用上高质量的组件。 这样大家就能把时间省下来，去解决真正重要的问题——比如怎么更好地服务用户，怎么让产品真正有用，而不是卡在一个按钮该怎么动上面。",
+      "summary": "Uiverse.io用免费开源组件降低制作现代界面的门槛，让开发者专注核心问题。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1781008889000,
+      "voteupCount": 7,
+      "commentCount": 1,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2047780044643345537?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "GhostAI",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--5418840264939119785",
+      "folder": "zhihu-public-search",
+      "title": "设计系统完全指南:从规范/组件库到完整体系,5步搭建+3个误区 - 知乎",
+      "content": "一、设计系统是什么？ 设计系统（Design System）可以理解为一套围绕产品设计建立起来的“统一语言”。 它规定了产品应该使用什么颜色、字体、间距和组件，也规定这些元素在什么场景下使用、不同状态应该如何表现，以及设计和开发如何共同维护这些规则。 比如，一个产品规定主按钮统一使用品牌蓝色、高度40px、圆角8px。当用户鼠标悬停时颜色变深，禁用状态使用灰色，加载时显示Loading图标。 如果这些规则只写在一份文档里，它更接近设计规范；如果把按钮真正制作成可以重复使用的组件，就形成了组件库；而当颜色、组件、交互规则、设计原则、开发规范、使用文档等全部连接起来，才真正构成一套设计系统。 1、设计系统和设计规范有什么区别？ 设计规范更像一本“说明书”。 它会告诉设计师，品牌主色是什么，正文应该使用多大字号，不同页面的间距是多少，按钮应该如何设计。 设计系统的范围则更大。 它不仅告诉你“应该怎么设计”，还提供可以直接使用的设计资产，并建立一整套维护和协作机制。 比如设计规范可能规定：“主按钮高度40px，圆角8px。” 设计系统不仅会写下这条规则，还会把主按钮制作成标准组件，并定义默认、悬停、点击、加载、禁用等不同状态。设计师可以直接拖入页面使用，开发也能找到对应的代码组件。 所以，设计规范是设计系统的重要组成部分，但设计系统不等于设计规范。 2、设计系统和组件库有什么区别？ 组件库是设计系统中最容易被看见的一部分，因此很多团队会误以为“做了一套组件，就是建立了设计系统”。 实际上，组件库解决的主要是“重复使用”问题。 按钮、输入框、下拉菜单、表格、卡片、导航、弹窗等元素都可以制作成组件。设计师下一次做新页面时，不需要从零开始画，直接调用已有组件即可。 但组件库并不会自动告诉你，这个组件为什么这样设计、应该在什么场景使用、不同组件之间如何组合、什么时候应该使用弹窗而不是抽屉。 这些都需要设计原则、交互规范和使用文档来补充。 因此，可以简单理解为：组件库解决“有什么可以用”，设计规范解决“应该怎么设计”，而设计系统解决的是“整个团队如何用同一套规则持续设计和开发产品”。 二、一套完整的设计系统包括什么？ 不同团队的设计系统规模差异很大，但一套相对完整的设计系统，通常会包含以下几个核心部分。 1、设计原则 设计原则决定的是整个产品设计的大方向。 比如一个企业级产品可能强调“清晰、高效、稳定”，一个面向年轻用户的消费类App可能更强调“轻松、有趣、个性化”。",
+      "summary": "设计系统涵盖规范、组件库与协作机制，比设计规范和组件库范围更大。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1794191917000,
+      "voteupCount": 0,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2103070840338264401?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "红旗飘飘",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--7360119738723181253",
+      "folder": "zhihu-public-search",
+      "title": "袋鼠云数栈UI5.0设计实战|B端表单这样设计,不仅美观还提效 - 知乎",
+      "content": "我们是 袋鼠云数栈 UED 团队，致力于打造优秀的一站式数据中台产品。我们始终保持工匠精神，探索前端道路，为社区积累并传播经验价值。 本文作者：大喜 相关文章： 袋鼠云出品！数栈UI 5.0全新体验升级，设计背后的故事 前言 表单是B端产品中最常见的组件之一，主要⽤于数据收集、校验和提交。比如登陆流程的账号密码填写，注册流程的邮箱、用户名等信息填写，都是表单应用的常见案例，在数栈产品中也是出现频率⾮常⾼的组件。 尽管表单应用十分普遍，但在我们对旧版数栈产品进行调研时，发现许多产品同学都反馈了关于表单的问题。所以在实际设计时关于「表单」会有很多需要去思考的问题: ・标签是使⽤左右布局还是上下布局更合适？ ・标签⽂本过⻓要怎么解决？ ・提示信息怎么显示不会形成⼲扰？ ・操作按钮居左还是居右？ ・控件⻓度整体排列还是按输⼊预期错落有致？ ・…… 本文就根据数栈UI 5.0的设计逻辑，从表单构成、表单布局，以及表单的交互形式等多⻆度梳理了这篇文章，希望能给大家带来B端产品设计不一样的启示，这些干货知识相信你一定用的上。 表单的构成 尽管我们都对表单很熟悉，但为了确保清晰，我们还是先介绍一下它的构成。一个基础的表单通常由标签、表单域、提示信息、校验信息和操作按钮等基础组件构成。 标签 标签主要⽤于告知⽤户要录⼊的内容，通常需要简明扼要便于⽤户理解。 标签的放置分三种形式⽔平排列（右标签），上下排列（顶标签），显示输⼊框内（⾏内标签）。 数栈⽬前的表单⻚以上下排列的表单样式为主，⽔平排列的表单为辅。数栈UI5.0使⽤上下表单形式⽬的也是为了解决UI4.0中⽔平表单所存在的问题，⽐如标题过⻓、对⻬、备注提示信息位置不统⼀、视觉的整体性等。但不管标签是上下排列还是左右排列都有各⾃的优劣势，具体运⽤到⻚⾯中还是需要考虑实际的使⽤场景。还有⼀类⾏内标签应⽤较少，主要⽤于搜索框组件的使⽤。 上下排列-顶标签 应用场景： 适⽤基础表单、分布表单、抽屉、弹窗等表单交互形式。 优势： ・相⽐于左右对⻬标签可容纳更多字数 ・标签与表单域联系更加紧密，视觉横向移动距离⼩，最适合快速浏览操作（上下表单：单个标签到输⼊区平均耗时50毫秒；⽔平表单：单个标签到输⼊区平均耗时 240 毫秒） ・信息扩展性更强，可容纳更多提示信息来帮助⽤户更具象的理解以及预防错误发⽣ ・表单整体布局更加规则且有秩序 劣势： ⼀定程度上占⽤⼤量的纵向空间，纵向空间利⽤率不⾼。",
+      "summary": "B端表单设计需统筹标签布局、提示信息、操作按钮等要素以兼顾美观与效率。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1706163612000,
+      "voteupCount": 1,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/676978803?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "袋鼠云数栈 UED",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-634011228636220402",
+      "folder": "zhihu-public-search",
+      "title": "Uiverse - 这个网站提供 4000 多个优雅精致的前端 UI 元素/组件,拿来就可以用,全都免费开源 - 知乎",
+      "content": "很多开箱即用的 UI 组件元素，无论是学习还是使用都很合适。 关于 Uiverse Uiverse 是一个专门提供用作前端开发的各种酷炫 UI 组件的网站，名称的意思是 Universe of UI，即 UI 宇宙。这个网站由来自捷克的 Pixel Galaxies s.r.o 公司建立并且运营，上面所有的 UI 元素都是来自世界各地的设计师和开发者自发分享自己的创意，并且将代码上传到上面，供其他人来学习和使用的。 值得 UI 设计师和开发者关注的理由 ・极具创意的 UI 元素/组件，大多数作品都运用了现代 CSS 语法构建，同时兼具了视觉和体验，无论是学习还是拿来使用，都非常适合； ・所见即所得。网站上展示的所有的 UI 元素都是运行的结果，可以直观地体验，感受酷炫和细致的交互。 上手体验和使用建议 Uiverse 网站十分简洁大气，首页是一系列新潮精致的按钮和开关组件，我们可以在首页的搜索框中输入关键词来搜索组件，比如“表单”。这样就能查看所有表单组件，几乎包含了常见的 UI 界面。 包含的 UI 组件类别 ・Checkboxe 复选框 ・Card 卡片 ・Input 输入框 ・Form 表单 ・Tooltip 气泡提示 ・Button 按钮 ・Toggle switche 切换开关 ・Loader 加载动画 ・Radio button 选项按钮 ・Pattern 平铺图案",
+      "summary": "Uiverse汇集数千个免费开源前端UI组件，可供学习借鉴和直接使用。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1718939951000,
+      "voteupCount": 4,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/704632637?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "那些免费的砖",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--1859123845688254245",
+      "folder": "zhihu-public-search",
+      "title": "探索 PrimeVue——开源项目的卓越之旅 - 知乎",
+      "content": "・H5-Dooring（页面可视化搭建平台） ・V6.Dooring（可视化大屏搭建平台） ・橙子6试卷（表单搭建引擎） 今天和大家分享一款让我觉得非常值得国内小伙伴学习的开源项目，不管从开源项目到商业化布局，都非常不错。 往期精彩 在当今快速发展的编程世界中，PrimeVue 作为一个备受关注的开源项目，正逐渐成为程序员们的得力工具。它不仅为开发者们提供了强大的功能支持，还在不断创新和进化，吸引着越来越多Vue程序员的目光。今天我就带大家一起探索一下PrimeVue这款项目。 你将收获： ・快速学习并上手PrimeVue开发中后台管理系统 ・PrimeVue 的使用场景和案例 ・PrimeVue 的开源商业模式揭秘 一、PrimeVue 详解 PrimeVue 是一个基于 Vue.js 的强大 UI 组件库。它拥有超过 90 个精心设计的组件，涵盖了从基本的按钮、表单到复杂的图表、数据表格等各种常见的用户界面元素。比如，我们可以使用 PrimeVue 的按钮组件来创建美观且交互性强的按钮，如： 而表单组件则可以帮助我们轻松构建各种类型的表单，包括登录表单、注册表单等，比如： 技术栈相关 PrimeVue 是一个用于 Vue.js 3.x 开发的 Web UI 组件库，使用了如下技术： ・Vue.js 3.x：PrimeVue 是基于 Vue.js 3.x 构建的，非常适合做多交互且可扩展的应用。 ・TypeScript：PrimeVue 对 TypeScript 有更好的支持，它提供了更好的类型检查和代码可读性。 ・Web 内容可访问性指南（WCAG）：PrimeVue 的组件是根据 WCAG 准则开发的，以确保组件对所有人都具有可访问性。 ・响应式设计：PrimeVue 支持响应式设计，能够在不同屏幕设备上提供良好的视觉效果。 ・主题定制：PrimeVue 提供了强大的主题定制能力，允许开发者轻松创建自定义主题。 ・图标库：PrimeVue 内置了 Prime Icons 图标库，提供了大量漂亮、全面的图标。 ・SASS：PrimeVue 的主题 CSS 是使用 SASS 编写的，SASS 是一种 CSS 预处理器，它提供了更多的功能和灵活性。 核心功能剖析 1.丰富的组件：PrimeVue 提供的组件种类繁多，无论是简单的交互元素还是复杂的业务组件，都能在这里找到。",
+      "summary": "PrimeVue是基于Vue 3的组件库，组件丰富且开源商业化模式值得学习。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1719117469000,
+      "voteupCount": 4,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/704934031?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "徐小夕",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--7080893919635879522",
+      "folder": "zhihu-public-search",
+      "title": "前端UI基础组件p1 | 学习AI开发第一步系列 - 知乎",
+      "content": "与间距的取舍：简单的视觉分离优先用间距（留白），语义分界才用分割线——线用多了画面会碎。给 AI 的句式：「设置页用带标题的水平分割线：每段标题（通用/通知/隐私）置于线左，线颜色用弱化色，段间再加 24px 间距」。 划分内容区域的细分隔：实线、虚线，或带文字的标题分割线。能留白解决的别加线。 打个比方 分割线像文档里的小节线：正文留白够用就不用画线，需要强调「这是一节」才画条线再配个小标题。 怎么跟AI说 面向AI编程初学者：精准的描述 = 一次生成对的结果。下面是好/坏对比。 ・✅ 推荐：评论区每条留言之间用 1px 浅色分割线，删除按钮 hover 才出现，线宽与全站 line token 一致。 ・❌ 避免：感觉有点乱加几条线吧 —— 无目的加线会制造视觉噪音；先判断是信息分组问题还是间距问题，再决定用线还是留白。 常见误区 ・分割线必须完整贯穿？「虚线」「短实线」「带字分割」都是合法形态，按内容层级选即可。 实战要点 ・划分内容区域的细分隔：实线、虚线，或带文字的标题分割线。 ・能留白解决的别加线。 8. 折叠面板（Accordion / Collapse） 别名：手风琴、折叠 这是什么 标题栏点击展开/收起内容区：FAQ、分组表单、层级精简的利器。 折叠面板把「占地方」的内容压成一行标题，点击展开：FAQ 问答、筛选条件分组、设置项分组。要点：同时展开多个还是只能一个（手风琴模式）、默认展开哪个、展开动画与图标旋转。 与 Tabs 的分工：内容是并列排布且希望同时可见一部分时用折叠；严格互斥时用 Tab。给 AI 的句式：「FAQ 列表用折叠面板：每次只展开一项（手风琴），其余自动收起，展开箭头旋转 180 度，默认展开第一项」。 点击标题展开/收起内容的面板组，用于把长内容收进短版面，如 FAQ、设置分组。同一时刻展开一项还是多项要约定。 打个比方 折叠面板像行李箱的夹层拉链：平时贴着不占地方（收起），要拿哪层的东西拉开哪层（展开），同时拉两层互相挤着也不方便（互斥模式）。 怎么跟AI说 面向AI编程初学者：精准的描述 = 一次生成对的结果。下面是好/坏对比。 ・✅ 推荐：高级筛选用折叠面板：默认收起只显示「更多筛选」按钮，展开后多行条件分组，收起时保留已选条件。 ・❌ 避免：做几个能展开的块 —— 互斥还是多开、默认态、内容结构都没说，AI 只能做无状态的展开动画。 常见误区 ・折叠面板只能手风琴式（同时开一个）？「同时可开多个」也是合法模式，取决于内容是否互斥。",
+      "summary": "前端UI基础组件应优先用留白分隔，语义分界才用分割线，并向AI精确描述需求。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1788056291000,
+      "voteupCount": 1,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2077338328802894860?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "希尔并不知",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--6864565329175323646",
+      "folder": "zhihu-public-search",
+      "title": "Vuetify - Material风格的Vue组件库,UI开发的加速器 - 知乎",
+      "content": "大家好，我是你们的JavaScript老师。今天要跟大家分享一个特别炫酷的Vue组件库 - Vuetify。它是一个基于Material Design设计语言的Vue UI框架，提供了超多即开即用的精美组件。有了它，我们能快速搭建出漂亮的界面，不用再为UI发愁啦！ Vuetify是Vue生态中最受欢迎的UI组件库之一。它严格遵循Material Design设计规范，不仅颜值在线，交互体验也相当不错。我第一次用它时就被惊艳到了，组件丰富、文档详细、使用简单，简直是开发者的福音！ 首先我们需要在项目中安装Vuetify ```javascript // 使用npm安装 npm install vuetify 然后在main.js中引入并使用 javascript复制 importVuefrom＇vue＇ importVuetifyfrom＇vuetify＇ import＇vuetify/dist/vuetify.min.css＇ Vue.use（Vuetify） constvuetify=newVuetify（） newVue（｛ vuetify， 小贴士 Vuetify 3.x版本需要Vue 3，如果你用的是Vue 2，要安装Vuetify 2.x版本哦！ 基础布局 Vuetify使用了12列栅格系统，让我们来看个简单的布局示例 vue复制 ； ； ； ； ；； ；我的应用； ； ； ； ； ； ；首页； ； ； ； ； ； ； ； ； ；左侧内容；",
+      "summary": "Vuetify遵循Material Design，组件丰富且易上手，可加速Vue界面开发。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1737048507000,
+      "voteupCount": 1,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/18768957034?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "Anoxia",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Answer-2333654165466281014",
+      "folder": "zhihu-public-search",
+      "title": "独立的表单组件应该如何设计? - 知乎",
+      "content": "在如今AIGC盛行的时代，这种CRUD的常规需求都可以用低代码平台搭建或者用AI直接生成了。类似于官方示例一样： 查询 优点是容易维护，缺点是扩展性差。综合考虑还是封装一个通用的表单筛选组件，这样会加快后续的业务迭代速度。 最初是这样设计的，如下图，每个页面只需导入对应的配置数据，就可以直接展示对应页面。通用组件目前只有下拉筛选类和文本输入类两种（基于element ui），单独定义两种类型即可。使用时只需维护好配置数据，通用组件可以得到最大程度的复用。 其中通用筛选表单组件设计如下： 就这样，按照上面的方案封装完成后，开心地使用组件（~~摸鱼~~）。示例项目采用vue-cli创建，vue2语法，默认已安装和注册了element ui组件库。如果仍对安装注册过程不清晰的同学，可跳转至 element ui快速上手。具体代码如下：",
+      "summary": "表单筛选宜封装成通用组件，各页面只维护配置数据以提升复用与迭代效率。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1717430045000,
+      "voteupCount": 1,
+      "commentCount": 0,
+      "sourceUrl": "https://www.zhihu.com/question/481318517/answer/3519254958?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "文艺理科生Owen",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--223810455388184838",
+      "folder": "zhihu-public-search",
+      "title": "独家素材整理——UI设计师的组件库 V0.1 - 知乎",
+      "content": "那么对于一个 APP 的界面，无论是视觉或者交互，都可以理解成是由若干模块所拼装的，在课程中将它们定义为“组件”，比如上次分享的文章： 如果观察电商类应用，结构大致都是 ・头部导航栏 ・顶部广告轮播 ・快速功能入口 ・商品列表 虽然形式很固定，但是每一个组件间都有很多值得我们去做创意和发挥的余地，即使是快速功能入口，图标也可以有非常多类型的变化。 那么，能越快熟悉这些形式并进行应用，就能留给我们越多的精力和时间去研究细节的创新。所以，为了我的学员可以更快的学习 APP 的基础形式，我们将主流通用的组件整理了一部分出来，并对每种组件类型提供了几种不同的展现方式。同时它们还可以更高效的组织页面的高保真原型，加快项目的进度。 下面展示其中几类组件： 信息流卡片 在信息流如微博、朋友圈等页面中呈现的卡片样式，包含12种类型。 快速功能入口 快速进入 APP 某功能的按钮列表组件，包含10种类型。 分类筛选组件 将信息内容进行分类展示并让用户选择的组件，包含9种类型。 还包括，背景图叠加信息的组件、登录注册页、分页器、日历组件、强提示弹窗、用户好友列表、设置列表、可视化数据类型等。以及，我们还提供了两组图标的类型以便调用，更好的表达原型内容。 还可以在规范的画布中看到目前这套原型使用的规范，目的是为了支持我们调用不同的模块进行组合时可以呈现出更整体的原型效果，如果你们要在上面添加新的内容，也应该尽可能遵循这些规则。",
+      "summary": "将App界面拆解为导航、入口、列表等通用组件并整理多种样式，可加快原型设计。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1528640187000,
+      "voteupCount": 102,
+      "commentCount": 11,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/37923349?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "酸梅干超人",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-8947471347935096563",
+      "folder": "zhihu-public-search",
+      "title": "用组件化思维做UI设计-干货 - 知乎",
+      "content": "大家下午好，今天给大家分享的内容是组件化的设计思维做UI设计。 什么是组件，组件就是经过设计元素组合使它有标准规范和可复用场景的基本模块，从字面上理解就是组是设计元素组合的方式，建就是由不同元件组成。 我们可以把界面不可分解设计元素理解为原子例如图片、文字、颜色、面板等；多个原子组合在一起形成分子例如：导航栏、标签栏、搜索框等；组件是把原子、分子排列组合，以模块的形式存在，例如商品卡片、订单列表等 组件的作用,目前一线大厂都是按组件化的方式进行设计的，把一些公共区域复用频率比较高的内容做成组件，这样可以解放设计师，让他有更多的时间去关注业务，不会把时间浪费在界面具体元素的搭建，按组件设计出来的页面更加规范、高效，也便于后期团队协作和维护。 目前可以搭建组件的软件有sketch、figma和xd，除了xd外其他两款软件都是组件插件，直接调用就行非常方便。 下面以sketch搭建组件为例给大家讲解 symbol组件注意事项 1.在给元件命名时、可以使用/进行分类，将不同类型的元件组织起来，便于查找 2.尺寸和样式一样的内容建立symbol控件库 3.转化symbol控件的内容，可以直接复制或在顶部symbol菜单中选择使用 4.symbol控件可变内容有文本、图片、symbol控件内组件替换三种。",
+      "summary": "用组件化思维将界面元素逐层组合复用，可提升设计规范性与团队协作效率。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1630140029000,
+      "voteupCount": 15,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/404491021?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "优途UX教育",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-225273416055321248",
+      "folder": "zhihu-public-search",
+      "title": "最全 Web端 UI组件库详解 - 知乎",
+      "content": "作为一名UI设计师，PC端设计也是我们的主要工作职责，尤其在中后台设计、官网设计、网站设计中，我们要熟知所有的web UI组件，今天给大家总结了关于web端UI组件，希望可以帮到你。 一、什么是UI组件 UI 设计组件（UI KIT），直译过来就是用户界面成套元件，是界面设计常用控件或元件，「组」是设计元素的组合方式，「件」由不同的元件组成。 二、组件的优势 1、保证一致性 Consistency 与现实生活一致：与现实生活的流程、逻辑保持一致，遵循用户习惯的语言和概念；在界面中一致：所有的元素和结构需保持一致，比如：设计样式、图标和文本、元素的位置等。 2、反馈用户 Feedback 控制反馈：通过界面样式和交互动效让用户可以清晰的感知自己的操作；页面反馈：操作后，通过页面元素的变化清晰地展现当前状态。 3、提高效率，减少成本 Efficiency 简化流程：设计简洁直观的操作流程；清晰明确：语言表达清晰且表意明确，让用户快速理解进而作出决策；帮助用户识别：界面简单直白，让用户快速识别而非回忆，减少用户记忆负担。 二、组件详解 1、布局 Layout A. 顶部-侧边布局-通栏布局，多用于应用型的网站 B. 侧边栏布局，采用侧边栏的页面，多用于展示类网站 2、导航菜单 NavMenu 导航可以解决用户在访问页面时： 在哪里，去哪里，怎样去的问题。一般导航分为“侧边栏导航”和“顶部导航”2 种类型。 选择合适的导航可以让用户在产品的使用过程中非常流畅，相反若是不合适就会引起用户操作不适（方向不明确），以下是「侧栏导航」和 「顶部导航」的区别。 A. 侧边栏导航 可将导航栏固定在左侧，提高导航可见性，方便页面之间切换；顶部可放置常用工具，如搜索条、帮助按钮、通知按钮等。适用于中后台的管理型、工具型网站。 B. 顶部导航 顺应了从上至下的正常浏览顺序，方便浏览信息；顶部宽度限制了导航的数量和文本长度。 3、面包屑 Breadcrumb 面包屑，显示当前页面在系统层级结构中的位置，并能向上返回，提供一个有层次的导航结构, 并标明当前位置。 用法指南： A. 当系统拥有超过两级以上的层级结构时；B. 当需要告知用户『你在哪里』时；C. 当需要向上导航的功能时。 4、按钮 Button 按钮用于开始一个即时操作。用法指南： 标记了一个操作命令，响应用户点击行为，触发相应的业务逻辑。",
+      "summary": "Web端UI组件能保证一致性、提供反馈并提高效率，需掌握布局与导航等类型。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1589775324000,
+      "voteupCount": 93,
+      "commentCount": 4,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/141734324?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "UI严选设计",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-2818733321504469570",
+      "folder": "zhihu-public-search",
+      "title": "最全面的移动端 UI组件设计详解:中篇 - 知乎",
+      "content": "上一期给大家讲解了 《最全面的移动端UI组件设计详解：上篇》，主要分享了：布局组件和导航组件2个部分；这次给大家带来：基础组件、表单组件和反馈组件详解，希望你在设计APP、小程序、H5页面中，能熟练使用和理解各种的 UI组件，今天给大家总结了关于移动端UI组件，希望可以在工作中帮到你。 Web端UI组件设计详解： 《最全Web端UI组件设计详解》 一、基础组件 Basis 1、状态栏 StatusBar 用于显示当前设备的时间、电池电量、蓝牙、信号、定位等各种状态。 2、按钮 Button 按钮用于点击后出发一个即时操作。 用法指南： 标记了一个操作命令，响应用户点击行为，触发相应的业务逻辑。 在设计中，基本有以下四种按钮类型： 主要按钮：用于主行动点，一个操作区域只能有一个主按钮。 默认按钮：用于没有主次之分的一组行动点。 线性按钮：常用于添加操作。 链接按钮：用于次要或外链的行动点。 以及四种状态属性与上面配合使用。 危险：删除/移动/修改权限等危险操作，一般需要二次确认。 幽灵：用于背景色比较复杂的地方，常用在首页/产品页等展示场景。 禁用：行动点不可用的时候，一般需要文案解释。 加载中：用于异步操作等待反馈的时候，也可以避免多次提交。 3、单元格 Cell 一个单元格，通常用于数据输入 4、图标 Icon 图标设计，保持一致性和统一性的原则，视觉统一，大小比例统一。 A. 线性图标 B. 面性图标 C. 线面结合图标 5、图片 Image 有多种图片填充模式，支持图片懒加载、加载中提示、加载失败提示。 6、弹出层 Popup 弹出层容器，用于展示弹窗、信息提示等内容，支持多个弹出层叠加展示 二、表单组件 Form 1、单选框 Radio 在一组备选项中进行单选 2、复选框 Checkbox 一组备选项中进行多选 3、日历 Calendar 按照日历形式展示数据的容器。 4、输入框 Field 表单中的输入框组件 5、步进器 Stepper 步进器由增加按钮、减少按钮和输入框组成，用于在一定范围内输入、调整数字 6、选择器 Picker 选择器组件通常与弹出层组件配合使用 7、表单 Form 用于数据录入、校验，支持输入框、单选框、复选框、选择器、文件上传等类型组成。用以收集、校验、提交数据 8、日期选择器 DatePicker 用于选择时间，支持日期、时分等时间维度，通常与弹出层组件配合使用。 9、时间选择器 TimePicker",
+      "summary": "移动端基础、表单与反馈组件的设计需明确用法、状态和视觉统一原则。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1593757911000,
+      "voteupCount": 25,
+      "commentCount": 4,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/154297903?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "UI严选设计",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--4172225773074104658",
+      "folder": "zhihu-public-search",
+      "title": "谈谈企业级 Web 应用里各种不同的 UI 组件设计思路 - 知乎",
+      "content": "在运行时，客户访问任何 Spartacus UI，我们都将会将渲染出的 HTML 原生代码对应的 DOM 元素，放置在上图第 21 行 Angular 路由指令 router-outlet 的正下方，成为其兄弟节点。 以客户访问 homepage 的场景为例，最后生成的 HTML 源代码如下： 上图是理解 SAP 电商云 Spartacus UI 运行时渲染原理的关键所在，展示了 SAP Spartacus 两个重要的容器组件。 标注2 显示的 cx-page-layout, 以及其若干个子节点 cx-page-slot, 分别对应了 SAP Spartacus 两大容器组件 PageLayoutComponent 和 PageSlotComponent 的选择器。 从 PageLayoutComponent 容器组件的模板文件实现能够看出，每个 PageLayoutComponent 的实例，实际就是 CMS 管理员在 Backoffice 里维护的一个 Page 在 Angular 端的具体呈现形式。 当最终用户访问 SAP 电商云 Spartacus UI 时，后者调用 OCC API，将对应 Page 在 Backoffice CMS 中的模型数据取回来，该 Page 分配的内容插槽信息，存储在上图第 16 行的 slots$ 变量里。PageLayoutComponent 使用 Angular 结构型指令 *ngFor, 遍历这个 slots$ 变量，将每条内容插槽记录的数据，传递给另一个容器组件 PageSlotComponent，其选择器为第 15 行所示的 cx-page-slot. PageSlotComponent 根据 PageLayoutComponent 传入的内容插槽信息，解析出该插槽分配的 CMS Components 信息。因为单个内容插槽可以分配多个 CMS Components，因此在第 10 行同样使用结构型指令 *ngFor, 遍历该内容插槽需要显示的每一个 CMS 组件信息，将该信息传递给第 19 行我们团队自定义的 Angular 指令 cxComponentWrapper. 这个带有我们部门名称前缀 cx - Customer Experience 的自定义指令，会根据传入的 CMS Component 类型，解析出对应的 Angular Component 元数据，然后调用 Angular Component creation API，动态创建 Component 实例并触发渲染流程。",
+      "summary": "企业级Web应用借助容器组件与内容插槽机制，实现页面结构的动态渲染。",
+      "keywords": [
+        "UI设计",
+        "组件设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1702531645000,
+      "voteupCount": 3,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/672194114?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "汪子熙",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--3852822924997384477",
+      "folder": "zhihu-public-search",
+      "title": "Flutter UI 拒绝平庸:5 分钟给你的 App 加上“大厂级”的丝滑交互(附源码) - 知乎",
+      "content": "实话实说，“快”是里子，“美”是面子。 为什么大厂的 App（像 Spotify、Airbnb、美团）用起来那么顺手？除了 UI 设计，更重要的是微交互 (Micro-interactions)。 很多 Flutter 开发者有个误区：以为做动画很难，要写一堆 AnimationController 和 Ticker。其实，到了 Flutter 3.x 时代，很多大厂级的动效早就被封装成了“一行代码”的组件。 今天不整虚的理论，直接教大家 3 招，只需要 5 分钟，让你的 App 质感原地起飞。 第一招：拒绝生硬，给按钮装上“弹簧” 🧊 ❌ 痛点： Flutter 默认的 InkWell 水波纹虽然标准，但在很多潮流 App 里显得太“公事公办”了。 ✅ 目标： 我们要实现 iOS 那种**“按压缩小，松开回弹”**的 Q 弹效果。这能给用户极强的心理反馈：“我点到了”。 🛠 核心代码： 别去写复杂的 Controller，直接用 Flutter 3.x 强推的隐式动画组件 AnimatedScale。 Dart class BounceButton extends StatefulWidget { final Widget child; final VoidCallback onPress; const BounceButton({super.key, required this.child, required this.onPress}); @override StatecreateState() => _BounceButtonState(); } class _BounceButtonState extends State{ double _scale = 1.0; @override Widget build(BuildContext context) { return GestureDetector( onTapDown: (_) => setState(() => _scale = 0.9), // 按下缩小 onTapUp: (_) => setState(() => _scale = 1.0), // 抬起恢复 onTapCancel: () => setState(() => _scale = 1.0), // 移出取消",
+      "summary": "Flutter可用隐式动画组件快速实现按压缩放回弹等大厂级微交互效果。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1764754288000,
+      "voteupCount": 12,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/1977309401791615491?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "道长来吃糖",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Answer-6669525803780056383",
+      "folder": "zhihu-public-search",
+      "title": "界面设计包括哪些细节、如何深入? - 知乎",
+      "content": "一、文字、图标之间风格的统一性 同一界面中的字体风格尽量统一，同一产品中所有字体总数不超过三个，且风格尽量相似。除此之外还需注意不同级字体的大小区别，以及同级标题的字体大小统一。同理，界面图标的风格也要注意统一，不要一会儿扁平图标，一会儿线性图标，很容易在视觉上给使用者“混乱”的感觉。 而这部分的内容也往往作为一个重点细节展示在申请交互专业的同学作品集当中，比如下图中汉艺学生H同学（交互设计专业），对于APP prototype Visual language的细节设计： 二、适当的留白空间 无论是文字部分的行间距与字间距，还是各内容版块之间的混排距离都要适当留出间隙。不要将界面设计得太满，视觉不适的同时还会造成用户的信息阅读负荷，从而降低用户的使用体验愉悦程度。 三、巧用渐变色和阴影优化界面视觉效果 渐变色和阴影的处理将一定程度上增加界面中交互菜单的立体感，从而使整体界面的视觉效果变得更加高级。但对于渐变色的选择一定要谨慎的使用，避免选择色差较大的渐变色，或者饱和度高的颜色，在视觉上给用户界面过花，俗气的感觉。比如汉艺学生M同学（交互设计专业）在作品集APP项目原型 Visual language的细节设计，注意菜单以及按键的阴影细节处理： 以上都是较为常见的界面细节设计，大家注意对此类界面设计的赏析要多学会积累，多看Behance、Pinterest等网站并搜索交互设计、UI等关键词，逐渐加强这部分的个人能力。 除此之外，我们再来聊聊交互界面中的动效设计——一个常被大众忽视，但效果和作用极大程度上影响用户体验的微交互细节。 四、人性化的交互动效 所谓微交互，就是常常会被菜鸟设计师所忽略，但却会对界面信息的转化率产生巨大影响的细节设计，它直接影响着用户体验的好坏。设计者需要着眼于某个单项交互时间或者任务，创造出吸引人或者令人高兴的瞬间，换句话说，就是让用户在体验的瞬间感受到人性化的设计。 举个例子，交互动效在界面设计中很重要的一个作用就是提高产品功能的可用性和互动性，当用户发出一个交互指令后，界面应当做出反馈或响应，加速交互过程中的使用潜力，从而起到改善用户使用体验的作用。 这个过程如果慢了的话用户会感到反应迟钝，快了的话又会在视觉上不适，虽然细节差异极其细微，但却很大程度上影响着用户的冷静和信任度。",
+      "summary": "界面设计需统一文字与图标风格、适当留白，并谨慎使用渐变和阴影提升质感。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1541242165000,
+      "voteupCount": 17,
+      "commentCount": 0,
+      "sourceUrl": "https://www.zhihu.com/question/20419704/answer/524206150?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "康石石",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-1205762919227133653",
+      "folder": "zhihu-public-search",
+      "title": "关于动效落地,我们可以做的更多 - 知乎",
+      "content": "针对动效输出的选择正在变得越来越多，然而作为设计师我们仅仅只是对动效输出的选择有所了解往往产出的结果还是会不尽如人意。了解动效落地背后的原理，可以帮助我们在设计的前期阶段就了解应该如何去做设计才能更容易的对接和落地。 随着技术革新，用户对于产品细节的感知度和挑剔程度正在日益剧增，越来越多的产品都在尝试通过不同的手段来打造产品的差异化，而动效设计作为近年来大火的设计趋势之一也被越来越多的产品所青睐。动效对于一个优秀的产品也在日渐从 “锦上添花” 的地位慢慢变成 “必不可少” 的构成元素。但是当我们去观察身边很多的线上产品对于动效落地把控的时候发现现实结果往往并不尽如人意，很多优秀的概念、在想法阶段到最终落地几乎被打磨的体无完肤。我们以往的经验告诉我们可以通过简单的方式输出我们的设计作品并且加以跟进就可以使线上的结果达到很高的完成度，但是当我们面临动效输出的时候会发现，输出的选择在日渐变多，但是输出的结果还是很难达到理想的状态。 目前市面上针对动效的输出与落地主要还是围绕着基础的几种输出方式，输出方式的选择就困扰着很多的设计师，而作为设计师我们要做的不仅是了解在什么情境下应该选择什么样的输出方式，更应该了解这些流程化的输出方式的原理以及围绕这些原理我们可以在整个产品的设计流程中可以做到的更多的事情。 产品中的动效分类 在了解动效落地方式的选择之前，我们需要明白的第一件事是互联网产品当中的动效分类与一般意义上的动效有很大的区别。广义的我们把 UI 动效分为三类： 一、情感化动效 情感化动效偏向于感性的层面，主要目的是增加我们产品的气质和传达情绪，增加产品的魅力值，在一些小的细节上我们加入一些情感化的元素也可以以彩蛋的形式给用户惊喜。比较常见的有 app 中的 loading 动画，点赞动画等。 二、交互动效 产品流程、交互行为的串联，不论可实际操作的交互原型还是纯做 demo 展示的动效过场都可以算作交互动效设计，交互动效最基础的的形态就是原型流程图的串联交互稿。交互动效又可以细分为转场动效和微交互，分别应用于页面衔接和基础组件的交互反馈。前者可以传达给用户产品的层次结构和空间关系，后者可以使用户减少操作成本。 三、复合型动效 复合型动效不局限于感性层面的情绪传达，也不局限于交互行为的串联，往往真实场景当中更多的也是这一类动效，在与开发人员对接阶段也更容易存在各种各样的不稳定因素，对于设计师而言也存在更多层面的挑战性。",
+      "summary": "动效落地需理解输出方式原理并在设计前期规划，才能真正还原设计效果。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1565914763000,
+      "voteupCount": 49,
+      "commentCount": 6,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/78228270?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "Jadon7",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--4291756760263322867",
+      "folder": "zhihu-public-search",
+      "title": "UX/UI 设计中的微交互 - 知乎",
+      "content": "微交互是设计界的无名英雄，为每一次点击、点击和滚动增添了技巧、参与度和功能。从令人满意的消息发送声音到平稳过渡菜单首先，这些微小的细节在塑造用户感知和相互作用。它们在数字中相当于友好的点头或令人放心的微笑，让用户感到被倾听、被理解和被重视。 探索原理，最佳实践，以及制作有效的微交互背后的创意技术，以创造更愉快、难忘和以用户为中心的体验。 什么是微交互？ 微交互指的是一个微小的、微妙的、通常是短暂的互动发生在一个用户界面提供反馈、指导用户或增加参与度。这些交互集中于单一任务或反馈机制，旨在提供即时、明确的响应用户操作。 微交互的常见示例包括当按钮单击后，当您在之间切换时会出现动画过渡设置，或轻柔的振动设备来表示动作的完成。虽然单独来看这些相互作用很小，但当聚集在一起时，这些相互作用会显着影响整体用户体验。 微交互的要素 微交互在增强用户体验通过提供指导、反馈或帮助完成任务。让我们深入研究定义这些的主要元素互动： ・触发器：触发器是启动微交互的操作，例如当您点击智能手机应用程序时图标。 ・规则：这些是触发后事件的顺序。例如，向下滑动移动的新闻应用程序可能会导致其内容根据预定的规则进行刷新。 ・反馈：反馈涉及告知用户正在进行的过程。一个常见的例子是网页中看到的加载中。 ・循环和模式：这些元素决定了微交互的期间和重复。例如，激活手机上的静音模式会使其保持该模式直至更改，这说明了微交互中的模式。 沟通进展 在数字平台中，无论您是上传照片、下载文件或刷新您的 Feed，微交互作为友好的推动，说：“等一下，我正在努力！” 它们通常通过进度条、旋转来直观地表示过程图标，或更改百分比。 这些微交互提供了令人安心的保证，让用户知道他们在这个过程中所处的位置。通过这样做，他们可以防止混乱，减少不耐烦，并且只是让等待时间变得更容易忍受。 提供系统反馈和通知 雅各布·尼尔森 (Jakob Nielsen) 强调的基本原则之一启发式强调向用户提供有关系统的反馈的重要性地位。当用户与系统交互时，无论是通过提交形式, 调整设置或执行其他操作时，系统必须清楚地传达其状态作为回报。 精心设计的微交互恰恰可以实现这一点。例如，当保存编辑的文档时，会出现简短的“已保存！” 可能会弹出通知。同样，如果有人尝试在未填写必要字段的情况下提交表单，这些空白字段可能会亮起或晃动以引起注意。 此外，通知，一个子集微交互，旨在让用户了解系统或应用程序事件。",
+      "summary": "微交互通过触发器、规则、反馈等要素为界面操作提供即时明确的响应。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1706585021000,
+      "voteupCount": 1,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/680523930?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "嘎嘎开心",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--4400985958461000337",
+      "folder": "zhihu-public-search",
+      "title": "2026 微交互:动效设计的新规则 - 知乎",
+      "content": "2026 年,微交互不再是「加个动效让它更好看」。动效已经成为品牌调性的默认载体,和配色、字体一样是设计系统的组成部分。还在把动效当附属功能的产品,看起来已经过时了。CreativeAlive 盘点了今年最值得关注的 5 个微交互趋势与实操工具链,看完你会知道怎么用到自己的项目里。 看完这篇,你会知道: 1. 2026 年微交互的 5 个核心趋势:从弹簧物理到手势驱动的生成式动效 2. 为什么把动效从「装饰」升级为「品牌层」,设计师该怎么做 3. 动效无障碍(Reduced Motion)与性能优化的硬性规范 --- # 2026 微交互:动效设计的新规则 微交互是什么? 就是一个按钮按下时的反馈、一个开关切换时的状态变化、一个列表重新排序时的视觉节奏。过去,这些细节是「加分项」;2026 年,它们已经是产品的默认组成部分——而且地位越来越核心。 CreativeAlive 最近发布了一份 2026 微交互趋势盘点,提出了一个核心判断: 动效已经成为 UI 中承载品牌调性的第一层,而这一直是微文案独自承担的工作。 这句话值得展开说说。 --- 为什么动效在 2026 年变得这么重要 三个因素同时到位: 用户读得越来越少了。AI 摘要工具的普及,让用户习惯了扫一眼就走。如果你的按钮标签不靠动效来强化,它真的会被忽略。 动效工具链成熟了。Framer Motion、React Spring、GSAP,以及原生 CSS 的 @scroll-timeline 和 view-transitions,都已经达到生产级别的稳定状态。也就是说,你想做的动效,现在有成熟工具可以做到。 设备有表达力了。120Hz 屏幕、触觉引擎、GPU 加速合成,让 16ms 以内的响应成为现实。动效不会再卡。 --- 2026 年的 5 个核心微交互模式 1. 弹簧物理替代线性曲线 线性(linear)和缓出(ease-out)曲线,现在感觉是机械的。弹簧(spring)——配置质量、刚度、阻尼——感觉是活的。 典型案例:Radix 的命令菜单、Raycast 的启动器、Arc 的标签页切换动画。 一个判断标准:现在如果你的产品还在用 cubic-bezier 缓动曲线切回弹簧动效,用户会感受到「这个产品变老了」。 关键参数:进入时有轻微过冲(overshoot),退出时轻柔落定(settle)。 --- 2. CSS @scroll-timeline:滚动驱动的原生动效",
+      "summary": "微交互动效已成为品牌调性的核心载体，需兼顾无障碍与性能规范。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1784509918000,
+      "voteupCount": 1,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/2062464758532551929?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "设计师邱兴",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--4650926620396674681",
+      "folder": "zhihu-public-search",
+      "title": "UI 动效:提高交互方式的一个非常美妙的解决方案 - 知乎",
+      "content": "微交互是一个完成单个任务的一瞬间事件。它给出了让用户清楚某种物理交互已经完成的提示。比如，这可以是动画按钮、切换、触发等等。微交互非常重要，事实上也是设计的未来。 Stefano Malachi:动画按钮 2. 表示进度状态 这种 UI 交互显示 APP 的刷新和加载状态。在移动端，下拉刷新动效目前算是最受欢迎的动效了。在等待加载更多内容时，不仅可以告知用户状态，还可以为用户提供时尚、美观和趣味。 Stefano Malachi:进度状态 3. 显示关键导航 清晰的导航对于APP产品的设计师来说总是非常重要的。用户总是希望抢先看到最关键的事物。通过表现对所选中的导航的活动状态，这将立即吸引用户的注意力到内容上来。 StefanoMalachi:导航 4. 给数据可视化带来奇效 明显的谈到数字时人们总会感觉无聊。数据对于用户来说就是数字和表格。这是对的、有逻辑的，可数据总是用这些东西和逻辑表现。添加 UI 动效将为用户带来情感上的好处，不仅美感还有易用性。数据可以用形状、颜色和渐变来重新展示，让活力注入到布局和动效中。 Stefano Malachi:数据可视化",
+      "summary": "UI动效可提示操作完成、展示进度、引导导航并让数据可视化更具吸引力。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1495673955000,
+      "voteupCount": 23,
+      "commentCount": 3,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/27093254?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "逗砂",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--1538640503762237281",
+      "folder": "zhihu-public-search",
+      "title": "从iPhone的灵动岛谈起,聊聊UI中的动画世界 - 知乎",
+      "content": "虽然iOS6和iOS7使用的都是缓入缓出（Ease-in-ease-out），但iOS6以同步的加速度进行缓入和缓出，而引入了扁平化设计的iOS 7则采用了“更快地缓入、更慢地缓出”。 WWDC 2018 Designing Fluid Interfaces中也有提到交互体验的本质是响应（Response），前期更快的加速度可以让用户感受到手机理解了自己的意图。而用户本身就需要一段缓冲时间来思考下一步的操作，因此将后期动画的速度减缓正好提供给用户重新定位、思考下一步操作的时间。 ・空间一致性 现实生活中我们会感受到物体通常以相同的路径出现和消失。也就是说当我们看到一个物体被另一个遮蔽物遮挡后，我们不会认为该物体凭空消失了，而是会觉得它依然存在于遮蔽物后。如果该物体从另一地方突然出现，那就会有一种魔术感。 WWDC 2018 Designing Fluid Interfaces中也提到，当新页面是通过向左划动出现，那么当我们要返回上一页时就应该向右划动。手机的界面同时也是一个画框（遮蔽物），我们从哪里拿来的东西就该放到哪里去。因此只有和我们在物理世界的理解相匹配的UI设计才会让人感到流畅自然。‍ ・动态运动 我们的思维和身体总是处于运动状态，所以只有当界面保持动态才能让它显得更加真实。现在在UI设计中使用的动画主要有两种形式：定时动画（Timed animations）和动态运动（Dynamic motion）。 有关前者，当用户轻触屏幕后，动画的控制权就将完全交给设计师。设计师将在规定的时间中设计动画内容，当动画完成后再将控制权再交还给用户。 而如果要设计一个流畅的UI，则需要让用户从设计师手中拿走对动效的控制权，让动态行为（Dynamic Behaviors）和交互（Interaction）同步进行。在下一部分，让我们来看看UI设计师是如何从角色动画中吸取经验的。 03 UI动画和角色动画的异同 1981 年，迪士尼动画师Ollie Johnston 和 Frank Tomas撰写了《生命的幻象》（The Illusion of Life: Disney Animation），其中概述了动画的 12 条核心原则。 虽说这些原则原本是用来说明卡通角色动画的，但其本质同样是将现实世界的运动规律进行归纳、简化抑或是夸张化，在这一点上来看与UI动画非常相似。 实际上WWDC上提到的一些观点也与动画12原则有着极大的共通点。",
+      "summary": "UI动画应遵循响应速度与空间一致性，使交互体验更自然流畅。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1666069307000,
+      "voteupCount": 10,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/574697431?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "动画学术趴",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--5226094705023490797",
+      "folder": "zhihu-public-search",
+      "title": "场景UI交互动效设计法则与12种常见设计 - 知乎",
+      "content": "场景UI 交互动效的首要目标应是支持和增强用户在状态间的转化，在进行场景UI 交互动效设计时，通常遵循着6个目的、4项作用以及5大应用法则： 动效存在的6个目的： 1、吸引用户注意力在指定区域 2、表现对象和用户操作间的关系 3、维持多窗口或多状态的上下文关系 4、提供持续性事件的认知感 5、创造虚拟空间引导用户在状态和功能间转化 6、创造沉浸感和趣味性 场景UI 的4项作用： 1、支持微交互 2、显示运动过程 3、解释 4、装饰 动效具备描述空间关系，功能，富有美感和流动性的目标。动效显示了 APP 是如何组织的，动效时刻在提示、引导用户： 1、引导窗口切换 2、提示用户接下来发生的事 3、对象间的层级感和空间感 4、减缓用户对等待事件的认知 5、美感和个性化 在进行产品设计时，动效设计应遵循5大法则： 1.State 告诉用户对象和窗口的状态是如何变化的 当界面中对象状态需要发生变化时，可以用动效展示变化的过程，让用户更清楚的感知到该变化。相应的，当窗口发生变化时，可以用动效更清楚展示窗口是如何从一个状态转变到另一个状态的。 2. Attention 吸引用户注意力，告诉用户做什么 当你想让用户关注某一个区域，或执行某一个操作时，可以通过动效吸引他们的注意力。当用户需要执行操作时，注意 UI 和动效的结合要能告知用户需要进行的操作。 3. Feedback 告诉用户操作和对象间的关系 当用户执行了某一操作后，动效是一个非常好用的反馈机制。通过动效的适当运用，用户可以清晰感知到自己操作的反馈，让用户知道自己做了什么。 4. Relief 缓解用户对应用处理速度的感知 当应用执行一个长时间操作时，可以用动效缓解用户对时间的感知，甚至创建一个假的动效效果（其实应用并不用处理这么长时间）。当下许多 APP 下拉时的加载动效运用的便是该原理。对于用户，他们关注的是感受到的速度，而不是应用实际消耗的速度。 5. Individuation 让产品更有趣和个性 为了让产品更有趣味性，可以在某些场合适当运用动效创造一些让人愉悦的动画效果。两点是笔者觉得需要注意的，一是动效时间要足够短，二是动效要足够流畅。 动效能够有效描述物体之间的逻辑关系，同时通过视觉效果，可视化的描述用户操作时候当前的状态，用户可以很清晰的感受到物体与物体之间的位置或者层级关系。",
+      "summary": "场景UI动效设计应围绕状态、注意力、反馈等法则服务用户的状态转化。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1647313498000,
+      "voteupCount": 0,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/481202736?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "Andy",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--8894481571825340054",
+      "folder": "zhihu-public-search",
+      "title": "满满的设计干货让你的UI交互动效成为精彩设计 - 知乎",
+      "content": "今天来告诉大家怎样才能设计精彩的UI交互动效 交互设计中的动画效果如果运用得当，通常可以一举多得： - 突出内容 - 活跃气氛 - 功能引导 - 强化品牌 希望这些案例会为你带来更多的设计灵感。 一、飞猪APP 飞猪App启动后搜索按钮有变成猪鼻子的动效，很可爱又符合品牌。但就是变成猪鼻子的次数太少，每次看到之后就要等好久： 二、菜鸟裹裹 菜鸟裹裹寄包裹的动态icon设计，很有趣，也可以提醒用户寄包裹有新的优惠券： 三、FigJam FigJam是一款多人协作在线白板工具，可以进行头脑风暴、绘制流程、多人协同标记等。当两个人同时长按“H”键时，就会出现highfive（击掌的动效），非常适合达成共识或颇有成效时使用： 四、钉钉 钉钉新增了“文字表情”，表情的语义反馈更加直接，样式引导的小动效也很贴切： 五、闲鱼 闲鱼App给自己设置昵称时的提示很有意思，右侧闲鱼的表情会根据昵称是否通过而产生变化。同时也会给用户推荐一些有意思的名字做选择： 六、APP Store App Store的中的页面切换动效，采用的是从中心向四周收放的方式，最大程度的减少页面跳转带来的时间损耗，视觉效果上也更加连贯： 七、淘宝截图分享",
+      "summary": "优秀UI交互动效可突出内容、活跃气氛、引导功能并强化品牌形象。",
+      "keywords": [
+        "UI设计",
+        "交互与动效"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1667005767000,
+      "voteupCount": 2,
+      "commentCount": 1,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/578410326?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "钰唐广告传媒",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-3923025176791276809",
+      "folder": "zhihu-public-search",
+      "title": "漂亮很重要!UI设计师必备的7种色彩搭配方案 - 知乎",
+      "content": "静电说： 合理运用色彩是每个设计师都应必须具备的技能，特别是插画师和UI设计师。色彩理论知识的重要性也变得愈加明显！ 首先，色彩是最直接性的“语言”交流，它能够在第一时间内吸引观众的注意力，使观者的“眼睛”得到放松或者警惕；其次，色彩是最为引人注目的视觉因素。 掌握色彩在界面中的运用，自然是一名优秀UI设计师必须掌握的必杀技，本文章向大家介绍一些在UI设计中，实用的色彩搭配方案，希望对大家有所帮助。 色彩作为视觉传达中非常重要的要素在UI设计中具有非常重要的作用，一个好的UI色彩提案可以起到： 1）显示界面的整体架构 2）明确视觉层级关系 3）营造界面整体风格，甚至增加转化 UI色彩搭配方案 色彩平衡在设计中至关重要，因为用户第一眼看到网站或应用时，颜色具有很大的影响力。设计师的色彩方案就显得尤为重要。 1。单色搭配 基于一种颜色以色调和饱和度区分层次。单色永远是一个经典的选择，因为它很难犯错或做出令人反感的配色方案。 2。相邻颜色搭配 选择色轮上相邻的颜色。这种类型的配色方案用于不需要对比度的设计，包括web或banner的背景。 3。高对比搭配 选择色轮上对立面的颜色混合。该方案与相邻色和单色相反，旨在产生高对比度。例如：蓝色背景上的橙色按钮非常吸睛。 4。协调对比搭配 这个方案与上一个方案类似，但是它采用了更多的颜色。例如：如果选择蓝色，则需要取其对立面中，相邻的2个其他颜色（即黄色和红色）。这里的对比度不如【高对比方案】那么强烈，但它允许使用多种颜色。 5。三色搭配 当设计需要更多的颜色时，可以尝试三色方案。它基于色轮上等距的三种不同颜色。为了画面的平衡，建议使用一种颜色作为主导，另一种作为辅助。 6。四分色搭配 四分色配色方案适合有经验的设计师，因为它是最难平衡的。它采用色轮的四种互补颜色。如果将所选颜色上的点连接起来，会形成矩形。这种方案很难平衡色彩。 7。主色调 辅助色 点缀色搭配 主色调 主题色即界面中偏向的颜色，比如京东的主题色就是红色，淘宝的主题色就是橙色。主界面到底应该选择什么样的色彩搭配呢？ 下面就来介绍几种方法： 第一种方法，可以根据企业 VI 来确定 UI 界面的主题色，通常一家企业的 VI 代表企业的文化或者行业属性，比如中国银行的 VI 主题色为红色，红色在金融行业代表涨的意思，同时红色也是中国人比较喜欢的颜色，所以以前做的一个中国银行的项目用的就是红色。 第二种方法，可以根据用户人群来确定UI界面的主题色，通常男生比较喜欢金属质感的黑色、灰色、蓝色系，女生喜欢的梦幻甜美色系、糖果色系，小朋友比较喜欢明度纯度比较高鲜艳的颜色，这些案例其实就在我们身边，平时多去收集或者观察包装盒，根据不同用户人群去分类分析，你会从中得到很多启发，一个精准的色彩提案已经成为用户体验中最重要的部分之一。",
+      "summary": "UI配色可采用单色、相邻色、高对比、三色等方案，兼顾架构与层级表达。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1527749720000,
+      "voteupCount": 19,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/37526984?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "境地创想UI教育",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--1268297452835504523",
+      "folder": "zhihu-public-search",
+      "title": "10年经验总结的高效 UI 配色策略 - 知乎",
+      "content": "掌握对于主色、辅助色、中性色的选择方法，那么对于 UI 配色的奥义来说，你已经掌握了一半，接下来就要了解更具体的实践思路了。 配色并不是只有色彩的色值本身，大家一直在研究各种色彩心理学和理论，却很少关心它们应用如何应用，如何配置。 所以，我根据主色和辅助色应用总结了一个配色的四象限表格，在分别看看它们对应的案例： 3.1 主色占比大，色彩丰富度高 主色会作为顶部标题栏或其它重要模块中的背景色，进行大面积应用，加深用户对品牌的认知和辨识度。而产品中又包含了大量功能和服务，需要用丰富的色彩来进行暗示，吸引用户关注。 3.2 主色占比大，色彩丰富度低 这类配色中，主色的应用占比也大，出现频率高，鲜有其它颜色出现。比较适用于图片内容丰富的题材中，或者是相对正式、品牌感强的应用。 3.3 主色占比小，色彩丰富度高 这是多数主流应用的趋势，降低主色占比，留出更多的空间给内容模块的展示上，突出自身带有的服务和功能。 3.4 主色占比小，色彩丰富度低 通常，会应用这种方式是因为产品的服务是相对单一，但也需要用户投入注意力的应用，设计师就会尽力避免给予用户过多的干扰。 每次在进行配色的时候，我们都需要对自己要应用哪种配色应用方式做出规划，然后再动手执行。有了这个目标，后面在整个项目的设计中的配色步骤就是水到渠成的事情了。 在实践前，我们要简单讲讲一个应用或者界面的标准配色的流程了，流程顺序如下： 具体应该怎么使用这套流程，我们用一个图虫 APP 改版的案例来做演示，首先从四象限中的第一个主色占比高、色彩丰富度高的类型做起。 4.1 配色流程演示 原型是 UI 设计的基本艺能了，在开始具体设计、配色前，搭建页面的框架原型是一个必备的条件，下面，是我们已经准备好的原型案例。 然后，我们确定以橙色作为应用主色，并在拾色器中进行确认。 有了主色，就可以对页面进行色彩填充和图片填充了。既然我们主色是占比大的，那么首先可以用到的就是顶部标题栏的背景色了，以及底部 Tabbar 中的选中色，大按钮色等。 接着，我们开始整理中性色的使用，选择新的颜色来填充文字和背景，清晰的表现模块层级，文字信息的权重。 最后，就是添加辅助色和其它色彩的元素了，这个步骤建议都是放在最后一步操作。因为色彩越丰富，越难控制，容易让整个画面显得杂乱无序，所以先完成基础搭建，可以更好的帮助我们判断彩色的使用是否合理。",
+      "summary": "UI配色应依据主色占比与色彩丰富度四象限选择策略，再按流程执行。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1640683170000,
+      "voteupCount": 22,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/450884038?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "UI设计师Anne",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--87566174968009486",
+      "folder": "zhihu-public-search",
+      "title": "UI 设计中的色彩 - 第 1 部分:使用色彩有效创建 UI 的基础 - 知乎",
+      "content": "・使用颜色来传达意义。不同的颜色有不同的联想。使用颜色向用户传达所需的含义。 ・使用颜色来创建层次结构。使用颜色在界面中创建层次结构并引导用户完成他们的旅程。例如，您可以为主要号召性用语按钮使用较亮的颜色，为辅助号召性用语按钮使用柔和的颜色。 ・使用颜色来创造对比。对比度对于可读性和可访问性很重要。对文本和其他重要元素使用高对比度颜色。 ・使用颜色来创造视觉节奏。使用颜色在界面中创造视觉节奏。这可以通过使用重复的颜色图案或使用互补色来创造平衡感来完成。 什么是配色方案？ 配色方案是在设计中一起使用的一组颜色。配色方案可用于创建各种不同的效果，例如创建和谐感、对比感或兴奋感。 单色配色方案 单色配色方案使用同一颜色的不同深浅。这可以在设计中创造和谐统一的感觉。例如，单色配色方案可以使用浅蓝色、海军蓝和宝蓝色。 类似配色方案 类似的配色方案使用色轮上彼此相邻的颜色。这可以在设计中创造一种和谐和流动的感觉。例如，类似的配色方案可以使用蓝色、绿色和黄色。 互补色方案 互补色方案使用色轮上彼此相对的颜色。这可以在设计中创造一种对比感和兴奋感。例如，互补色方案可以使用蓝色和橙色。 三元配色方案 三元配色方案使用在色轮周围均匀分布的三种颜色。这可以在设计中创造一种平衡与和谐的感觉。例如，三元配色方案可以使用蓝色、黄色和橙色。 分割互补配色方案 分裂补色配色方案使用一种颜色及其补色的两个相邻的三级颜色。这可以产生比互补色方案更微妙的对比。例如，蓝色的分割互补配色方案可以使用蓝色、黄绿色和蓝紫色。 四色配色方案 四色配色方案使用排列成两个互补对的四种颜色。这可以创建动态且具有视觉吸引力的设计。例如，四色配色方案可以使用蓝色、橙色、黄色和紫色。 为您的设计选择配色方案时，重要的是要考虑您想要创造的整体氛围和基调。您还应该考虑您的受众以及他们可能会觉得什么颜色有吸引力。",
+      "summary": "UI色彩应承担传达意义、建立层级、创造对比和视觉节奏的功能。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1699517174000,
+      "voteupCount": 2,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/661530454?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "5PLUS设计培训机构",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-5251706086933482277",
+      "folder": "zhihu-public-search",
+      "title": "UI设计中的配色指南 - 知乎",
+      "content": "色彩和文字一样，能和用户进行主动对话。色彩可以反映品牌的个性，吸引用户，并更好地传达信息。色彩可以反映品牌或产品的基本情绪、基调、概念以及内涵。研究表明，用户大约需要90秒钟来评估在线产品的质量。而在所有产品的评估中，有62％至90％都是色彩在影响潜意识里面的感受。 使用有效的调色板可以获得更好的用户体验。正确选择的色彩支持更好的信息可读性，可以增强号召性用语等元素的视觉强度。同时色彩可以满足用户的审美需求，刺激直观的交互行为。 色彩语言也会直接影响到用户的购买决策。如今，UI设计中的色彩设计已经成为任何在线营销策略的核心组成部分。 UI中色彩设计的基础知识 每个色彩的选择都有其独特的背后含义和文化内涵。 在合适的图案中选择正确的颜色 不同的色彩向感官传达了不同的视觉概念。理想情况下，在正确的时间和正确的模式中，针对正确的用户和正确的用户目标，选择一个正确的色彩。 首先需要先了解各种色彩背后的含义，它们会激发用户的哪些情感并作何反应。 让我们从色彩可以带来的情感和感知的差异入手： ・暖色包括红色、橙色和黄色。暖色能带来与温暖和舒适有关的情感。但是，它们也可能带来如愤怒、敌意或激情这样的情感。 ・冷色包括蓝色、绿色、靛蓝和紫色。冷色可以联想到安静、信任、信心以及思考，这些颜色有助于提高对企业的信任度。 ・不同性别对色彩的感知也存在差异。通常研究表明，男人比女人更喜欢灰色、白色或黑色，相比女人会更频繁的关注红色和蓝色的组合。 在设计产品界面时，请记住各种色彩的含义： ・红色既可以表示积极的感觉，也可以表示消极的感觉 ・橙色能在大多数人中引起兴奋的感受 ・黄色通常象征着快乐，幸福和阳光 ・蓝色表示安全、信任和保密 ・绿色能带来平静和更新迭代的感觉 ・黑色代表着神秘，但通常也与死亡和悲剧有关。其他时候，它也可能意味着现代或传统 ・白色通常意味着健康、透明和纯净 ・紫色通常会让人联想到财富和权利 以下是UI设计中选择合适的配色方案的方法： ・相似色：指在色轮上彼此靠近分组的色彩。饱和度和亮度偏移通常比色相的变化要好。 ・互补色：通常基于冷色和暖色之间相互补充作用的色彩方案",
+      "summary": "色彩能反映品牌个性并影响用户感知与购买决策，选色需结合情感含义。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1608988185000,
+      "voteupCount": 3,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/339763375?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "KaKira",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Answer--8276254165425837891",
+      "folder": "zhihu-public-search",
+      "title": "请问大家网站如何搭配颜色看起来舒服? - 知乎",
+      "content": "在前端开发与 UI 设计中，配色是决定网站视觉质感的核心要素。好的配色不仅能提升品牌辨识度，还能引导用户视线、强化信息层级、甚至直接影响转化率。但很多开发者和设计师在实际工作中，往往凭感觉选色，导致页面要么色彩杂乱缺乏秩序，要么对比度不足影响可读性。 本文整理了经过行业验证的 5 条配色黄金法则，帮你建立系统化的配色思路，文末附带实用的在线工具，可直接用于日常开发调试。 一、60-30-10 法则：构建色彩秩序的基础 这是设计界最经典的配色比例原则，源自室内设计，后被广泛应用于 UI 与网页设计。 ・60% 主色（基底色）：页面大面积背景、基础容器的颜色，决定整体视觉基调，通常选择低饱和度、中性偏柔和的色彩。 ・30% 辅助色：用于次级区域、侧边栏、卡片背景、导航栏等，与主色形成适度对比，丰富视觉层次。 ・10% 强调色：用于按钮、链接、高亮提示、重点数据等需要用户关注的交互元素，占比最小但视觉权重最高。 实际应用中不必严格卡死比例，但整体视觉权重应遵循 “主色主导、辅助过渡、强调点睛” 的层级关系。例如一个商务风后台系统：60% 白色 / 浅灰背景 + 30% 浅蓝侧边栏 + 10% 深蓝主按钮，整体秩序感会非常清晰。 二、色彩心理学：匹配品牌调性与用户情绪 颜色自带情绪属性，选择主色时需与产品定位对齐，避免视觉传达与产品调性脱节。 色系 情绪感知 适用场景 蓝色 专业、信任、冷静、科技感 金融、科技、企业官网、SaaS 产品 绿色 自然、健康、安全、增长 医疗、环保、理财收益、成功状态 橙色 活力、温暖、行动、食欲 电商、外卖、促销活动、号召按钮 紫色 优雅、高端、创意、神秘 美妆、奢侈品、文创、艺术平台 红色 热烈、警示、紧急、重要 错误提示、删除操作、限时抢购 注意：同一色系下，明度和饱和度的变化也会彻底改变气质 —— 高饱和蓝色更显活泼年轻，低饱和深蓝则更沉稳商务。 三、对比度法则：可访问性的底线要求 很多配色 “看起来好看”，但实际文字可读性很差，尤其对视力不佳的用户不友好。这里必须遵循 WCAG 无障碍标准： ・正常文本（小于 18px）：对比度至少达到 4.5:1 才能通过 AA 级标准，AAA 级要求 7:1 ・大文本（大于 18px 或加粗大于 14px）：对比度至少达到 3:1 通过 AA 级，AAA 级要求 4.5:1 ・图标与非文本交互元素：建议对比度不低于 3:1",
+      "summary": "网站配色可遵循六三一比例、色彩心理学等法则，建立有秩序的色彩层级。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1785630614000,
+      "voteupCount": 3,
+      "commentCount": 0,
+      "sourceUrl": "https://www.zhihu.com/question/23873710/answer/2067165305063977946?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "码剑客",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--3252979380550187944",
+      "folder": "zhihu-public-search",
+      "title": "UI界面配色,怎么才能做到惊艳的效果? - 知乎",
+      "content": "对于新的客户来说，你得主要竞争力就是作品，可以肯定的是，你可以决定你得作品想要表达什么。如果你只想展示的风格的一面，例如，你想让客户笑，想让他严肃，那么这一条并不适合你。然而实践证明，当你提供各种不同配色的作品时，他们可选性更多，成功率也更大。 3、尝试渐变 2018年开始的趋势，更多的应用渐变，可以加强颜色的感染力。但是必须提到的是，很多设计更喜欢避免渐变色。然而，现在渐变色已经越来越有潜力，合理的应用在设计中，反而可以为颜色的选择中加分。 4、尝试干净的组合 无论在什么组合中，颜色都应该感觉干净。即使是特别大胆的创新和尝试，都不应该在屏幕和页面上留下污垢。清晰度提高了可用性和可读性，并使所有的颜色都尽可能的发挥自己的影响力。 5、尝试用颜色作为背景 用颜色来呈现作品，也需要用颜色来衬托作品。通常，设计师们会把经理更多的放在作品本身上，而减轻了对背景的关注。然而，更多的时候背景可以成为另一个活跃主题的要素，可以使作品看起来更富有表现力。不要错过尝试的机会，也许这个选择是正确的。 6、用黑白模式选颜色 应用程序有的时候不仅仅是为了传输视觉信息，而且要能够与产品进行简单和成功的交互。检查设计方案的有效性最好的方法就是通过黑白外观来测试。观察黑白模式下的作品，会更快的发现什么元素是更引人注目。这不会减小颜色对设计的影响，相反能能好的发现无效的颜色组合，发现更多潜在问题，也可以让设计师更关注色盲用户的体验感。 7、从艺术中获取灵感 获得灵感并将灵感转化为设计的最好方法就是观察艺术。经典艺术，现在艺术，数字艺术。水彩画，油画，炭画，水粉画。任何一种艺术都能吸引设计师的共鸣。艺术在颜色的选择和应用的角度都非常有效，当然也都特别有创意。在你喜欢和欣赏的艺术家的作品中寻找灵感是非常有帮助的。获得灵感，并尝想象你在设计的作品就是一件艺术品，结果不仅对客户，甚至最你自己的提升都是惊人的。 8、关注细节 美国设计师查尔斯·埃姆斯说：“细节不是细节，他们在设计”。这是在应用程序或网站的UI设计与工作的关键法则，特别是当设计师选择组合调色板时。没有透彻的分析和关注，什么设计都有可能前功尽弃。颜色是将所有的细节展现出来的高效方法之一。颜色阴影和暗部也是加强视觉元素层次和机构的有效途径。 9、可用性是关键要素 设计一个UI不仅仅是平面设计，设计UI也是为用户提供可以方便快捷而且让生活更加幸福的产品的过程。",
+      "summary": "UI配色可通过渐变、干净组合、背景用色和黑白检验等方法提升惊艳感。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1609997637000,
+      "voteupCount": 66,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/33064087?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "蜗牛学苑IT培训",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--5213877056729932318",
+      "folder": "zhihu-public-search",
+      "title": "开源|一款专治“AI审美疲劳”的 UI/UX 设计技能包,支持跨平台、多框架一键生成专业级界面 - 知乎",
+      "content": "前端 前端输出默认基于HTML + Tailwind CSS，这是目前轻量、易维护的组合。但如果你用的是 React、Vue、Svelte、Flutter 或 SwiftUI，也没问题，它内置了对13 个主流技术栈的支持，只需在提示中提一句“用 Next.js 实现”或“生成 Flutter 代码”，它就会自动适配对应框架的专业实践。 更重要的是，它生成的代码不是“能跑就行”，而是严格遵循： ・• 可访问性标准（WCAG AA） ・• 响应式断点（375px / 768px / 1024px / 1440px） ・• 交互反馈（hover、focus、cursor-pointer） ・• 动效节奏（200–300ms 平滑过渡） ・• 无 emoji 图标（强制使用 Heroicons/Lucide SVG） 这些细节，恰恰是普通 AI 容易忽略的“专业感”来源。 后端 严格来说，它没有传统意义上的“后端”。整个推理过程由本地 Python 脚本驱动，通过多路并行搜索（产品类型、风格、配色、排版、图表等），结合100 条行业特定规则，输出结构化设计建议。 ・•页面模式：Hero-Centric + Social Proof（突出主视觉+客户证言） ・•色彩方案：柔粉#E8B4B8+ 鼠尾草绿#A8D5BA+ 金色 CTA ・•字体组合：Cormorant Garamond（优雅衬线） + Montserrat（现代无衬线） ・•反模式提醒：禁止使用霓虹色、硬动画、暗黑模式、“AI 紫渐变” 所有这些决策，都来自对真实商业案例的归纳，而非随机生成。 特点 ・•67 种 UI 风格：从玻璃拟态、粘土风到新拟物、极简主义，覆盖主流审美趋势 ・•96 套行业配色：SaaS、电商、金融、医-疗、美妆等专-属调色板 ・•56 组字体搭配：全部来自 Google Fonts，可一键导入 ・•25 类仪表盘图表：BI 场景也能智-能推荐 ・•98 条 UX 指南：包含无障碍、动效、响应式等实践 ・•持久化设计系统：支持生成MASTER.md全局规范 + 页面级覆盖文件，实现跨页面风格统一 技术架构 整体采用“推理引擎 + 规则库 + 输出模板”的三层架构： 1.1.输入层：接收自然语言需求（如 “Build a landing page for my beauty spa”） 2.2.推理层：并行查询 5 个维度（品类、风格、色彩、排版、图表），通过 BM25 排序和 JSON 条件过滤，匹配最优组合 3.3.输出层：生成结构化设计系统（ASCII / Markdown 格式），并可直接驱动代码生成",
+      "summary": "该UI设计技能包内置多框架适配与无障碍规范，帮助AI生成专业级界面。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1769230864000,
+      "voteupCount": 0,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/1998379763664953856?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "AI时代的弄潮儿",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-9217710225784750203",
+      "folder": "zhihu-public-search",
+      "title": "12个精选UI配色、渐变配色、纯色配色网站(内附使用技巧) - 知乎",
+      "content": "可以让系统默认抓取，也可以手动抓取图中的大色块，一张图片的配色就被我们copy走啦！ 这个网站还有在线调色的功能，算是比较全面专业的配色网站了。 最重要的是，它还是个中文网站啊！ 02 colorhunt colorhunt.co/ 一个很受欢迎的配色网站，每天都会更新新的配色。 每个色板的右下角可以看到上传时间，如果你对自己的审美没自信，可以参考左下角的点赞人数，挑最受欢迎的准没错。 03 colorfavs http://www.colorfavs.com Adobe霸霸出的配色网站，虽然网站不怎么好看，功能却专业强大。 不懂对比色、同类色、类似色这些概念是啥？不要紧，这个网站知道啊！ 选取你想采用的配色规则，还有色彩模式。 不管你怎么转动色轮。配色都会按着你选定的规则走。 从图片提取颜色的功能它也有，但是想复制色号需要登录，所以这功能我就不太推荐了。 04 hailpixel https://color.hailpixel.com 一个很酷的自助配色网站，移动鼠标即可换色，选好一组颜色后，点击页面右方即可增加一种颜色。 操作以此类推，想搭配几个颜色都可以。 05 palettable palettable.io/91B324 和hailpixel相似，享受皇帝般的翻牌快感，碰到不喜欢的颜色，就点【dislike】。 碰到合口味的，就点【like】，每确定一个颜色就会出现一个新色。 06 配色卡 peiseka.com/ 也是一个中文网网站，四色配色。 可在线调整背景色和字体颜色，适合查看整体搭配效果。 07 schemecolor schemecolor.com/ 这个网站有点厉害，什么类别的配色它都有。 平面设计、各国国旗标准色、网页配色、品牌配色、婚礼配色、肤色、季节等…… 点击网站右上角的Menu就能看到。 光是肤色就有整整三页，一页就有辣辣多，比蕾哈娜彩妆的粉底色号还多。 可以移动、修改、下载配色，存起来以后随时都可以用啦！ 唯一的缺点就是，网站加载有点慢。 UI配色篇 UI设计的配色除了美观性，还要考虑可读性和清晰度，下面这两个网站就很适合UI设计师。 01 flautui colorpicker http://www.flatuicolorpicker.com 网站简单明了的把颜色分成了七个色系，分别是红、紫、蓝、绿、黄、橙、灰。 并且提供多种色彩模式 灰色也有很多种色系，点击颜色模块中央即可复制色号。",
+      "summary": "多款配色网站支持按规则生成、图片取色和色板参考，可辅助UI选色。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1589268145000,
+      "voteupCount": 154,
+      "commentCount": 9,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/139930130?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "脑洞运营",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article--669377046117062563",
+      "folder": "zhihu-public-search",
+      "title": "色彩规范|如何科学的搭建UI色彩系统 - 知乎",
+      "content": "设计规范 在界面设计中，我们会遇到不知如何选取颜色，或配出来的色彩不和谐的情况，其实遇到这些困扰是因为我们没有搭建好我们的UI色彩体系。 色彩体系就是我们制定好的配色色板，它是我们在UI设计中的配色指南。像Ant design、Material design等设计规范中都有明确的给出自身产品的色彩体系。搭建产品的色彩系统对设计师是非常有必要的的。 △Material Design 色板 △Ant Design 色板 那么如何科学的搭建UI色彩系统呢？跟大家分享一套自己学习与总结的方法，希望对你有所启发，也欢迎大家一起交流呀～ 01 定义品牌色 品牌色是 体现产品特性和传播理念 最直观的视觉元素之一。在色彩选取时，需要先明确产品的品牌色。 了解业务属性与产品性格 品牌色的选取一般根据 业务属性与产品性格 进行选取。需要设计师了解产品所属领域、产品定位、目标受众群体等，以及我们的品牌色想 传递给用户怎样的情感， 唤起用户某种情绪呢？ 不同的颜色会带给用户不同的情感认知： • 红色： 代表兴奋、激动、力量... • 橙色： 代表愉悦、欢快、亲切... • 黄色： 代表温暖、明亮、高贵... • 蓝色： 代表安全、可靠、智慧... • 绿色： 代表生机、健康、环保... 比如支付宝的蓝色给人安全可靠的感觉，橙色的淘宝能激起人们的购物欲，星巴克的绿色给人自然环保的印象等等。 当我们不知如何选取品牌色时可以先看看我们同业务属性的产品有哪些颜色，这里给大家分享一个非常棒的网站： 这个网站包含全世界500强产品的品牌色，我们可以从这个网站找寻与我们产品业务相似的品牌色，获取灵感。 02 制定同频色板 定好品牌色之后，我们需要以品牌色的为基础，制定出我们产品的配色色板。后续在配色的时候，我们就从配好的色板去选取颜色。 制定24色板 我们以品牌色的色相（H）为基础，将 360°的色环分割成24份，得到24种不同的颜色。 也就是色相需要分别递增或者递减 15° （15°x24=360°） 为什么是24色板（24个色相组成的色环） 因为在360°色环上提取24个色相，需要我们以15°为增量进行计算。（15°x24=360°） 另外大家都知道相差15°的颜色为邻近色，那我们提取出来的任何两个相邻的颜色都是邻近色，我们拆分出来的色彩是比较和谐的。 我以支付宝的品牌色（#205 93 91）为例，来制定它的24色板。 保持S（纯度）、B（明度）不变，将其H（色相）分别递增或递减15°，得到24种不同的颜色。",
+      "summary": "搭建UI色彩系统应先依业务属性和产品性格定义品牌色，再扩展完整色板。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1611122936000,
+      "voteupCount": 29,
+      "commentCount": 4,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/345649328?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "回首向来嘚瑟",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    },
+    {
+      "id": "zhihu-Article-7663993139228172378",
+      "folder": "zhihu-public-search",
+      "title": "一篇文搞定配色,UI界面配色方法终极指南! - 知乎",
+      "content": "静电说：在UI设计的环节中，我们首先要对产品进行立项，然后进行产品调研，绘制低保真原型图，进行交互设计，随后设计师接手开始进行品牌塑造和高保真UI界面的设计工作。在这个过程中，配色是其中最重要的一环之一，也是很多设计师毕竟难以驾驭的环节，颜色不是脏了，就是不符合设计风格，用户不喜欢，要么就是存在色差，无法准确还原颜色。 要培养对颜色的敏感度，你必须要了解色彩的原理。在这个基础上去感悟，久而久之，色彩会在你手中变的游刃有余。下面这篇终极色彩指南非常值得一看~让我们不妨再系统梳理一下你的配色技巧吧！要用好颜色，软件和硬件两块，一个都不能少。 颜色属性 要知道颜色是如何工作的，我们需要知道它们有什么属性。颜色具有三个属性。有区分独特颜色种类的色相（hue）、区分原色深浅的饱和度（saturation）、区分明暗的明度（Brightness）。这三个属性用于创建各种视觉效果。首先，形状主要以亮度构成，颜色根据元素的功能进行分类。一般来说，我倾向于使用黑白和一种强调色。有时不止一种颜色用于不同的功能但重要的信息。 颜色模型 在使用Sketch或 figma 时，您经常会看到这些名词。什么是 RGB，什么是 HEX？如何在数字环境中表达颜色？设计中使用的颜色，电脑处理的颜色，显示器显示的颜色，都因规格而异。色彩空间是指用于管理在此数字环境中表达的色彩的标准。在数码产品中，颜色主要是RGB、HSL、HSB等，工作时主要使用HEX和RGB。 RGBA（红、绿、蓝、透明度）：这是一种通过将光红、绿、蓝三基色与表示透明度相结合来表现各种颜色的基本方法。 HSV/HSB（色相、饱和度、值或亮度）：这是一种直观且易于处理的颜色属性）。 HEX：从RGB转换为十六进制的代码，与其他元素相比具有可以一次复制粘贴的优点，是一种通用的颜色值，在各种环境中都易于输入。 所有程序都使用 HSB 来选择颜色并使用 Hex 显示它们。当您想使颜色变暗时，在设计时要方便得多，因为当您看到 HSB 的情况时，HSB 可以更直观地处理颜色属性，您可以减少 B 而不是通过混合红色、绿色和蓝色来变暗的 RGBA。但是在开发的时候，每个属性打个逗号打个逗号比较麻烦，所以我倾向于使用HEX，打码最少，容易区分。 主色和辅色 我倾向于严格和限制性地使用颜色，因为在数字产品 UI 中滥用颜色会干扰内容导航。 我们定义了颜色层次结构来管理标准。 服务中使用的颜色服务基本使用原色、二次色和黑白（Black, White）。",
+      "summary": "UI配色需先理解色相、饱和度、明度及色彩模型等原理，再系统运用。",
+      "keywords": [
+        "UI设计",
+        "视觉设计"
+      ],
+      "themeId": "work",
+      "importedAt": 1796640657844,
+      "publishedAt": 1670231117000,
+      "voteupCount": 3,
+      "commentCount": 0,
+      "sourceUrl": "https://zhuanlan.zhihu.com/p/589382447?utm_medium=openapi_platform&utm_source=b38f6831b176",
+      "authorName": "境地创想UI教育",
+      "analysisMethod": "model",
+      "provenance": "zhihu-search",
+      "summaryBasis": "search-excerpt"
+    }
+  ]
+}
