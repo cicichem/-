@@ -26,8 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
-      - name: Check AI topic counts and record matching
-        run: node --test tests/ai-demo.test.mjs
+      - name: Check all topic counts and record matching
+        run: node --test tests/*.test.mjs
       - name: Prepare the existing website
         run: |
           mkdir -p site
@@ -42,8 +42,9 @@ jobs:
         run: |
           if [ "$REFRESH_AI" = "true" ]; then
             node scripts/refresh-ai-demo.mjs site/zhihu-search.json
+            node scripts/validate-demo.mjs site/zhihu-search.json
           else
-            node scripts/refresh-ai-demo.mjs site/zhihu-search.json --reuse-existing
+            node scripts/validate-demo.mjs zhihu-search.json site/zhihu-search.json
           fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4

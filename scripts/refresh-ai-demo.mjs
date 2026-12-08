@@ -4,6 +4,8 @@ import { pathToFileURL } from 'node:url';
 import { createZhihuMcp } from './refresh-zhihu-mcp.mjs';
 import { normalizeSearchItem } from './zhihu-search.mjs';
 import { validateSummary } from './zhihu-summary.mjs';
+import { demoTopics } from './demo-topics.mjs';
+import { validateDemo } from './validate-demo.mjs';
 
 export const aiTopics = [
   { category: 'AI工具', count: 3, query: 'ChatGPT AI工具 使用技巧', fallbackQueries: ['Claude DeepSeek AI工具 使用教程'] },
@@ -32,10 +34,10 @@ export function mergeAiSnapshot(base, aiItems, fetchedAt = Date.now()) {
     ids.add(item.id); urls.add(url);
   }
   const parentCounts = {};
-  for (const word of ['UI设计', '人工智能', '视觉设计', '交互与动效', '设计系统']) {
+  for (const word of demoTopics.map(topic => topic.name)) {
     parentCounts[word] = [...kept, ...aiItems].filter(item => item.keywords.includes(word)).length;
   }
-  return { ...base, fetchedAt, topicCounts: parentCounts, aiTopics, aiTopicCounts: topicCounts, items: [...kept, ...aiItems] };
+  return validateDemo({ ...base, fetchedAt, topicCounts: parentCounts, aiTopics, aiTopicCounts: topicCounts, items: [...kept, ...aiItems] });
 }
 
 export async function refreshAiDemo({ secret, output, baseline = path.resolve('zhihu-search.json'), client = createZhihuMcp(secret) }) {
