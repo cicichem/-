@@ -3,6 +3,11 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      refresh_ai:
+        description: '重新搜索人工智能的十五篇帖子（消耗知乎接口额度）'
+        type: boolean
+        default: false
 permissions:
   contents: read
   pages: write
@@ -21,6 +26,8 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - name: Check AI topic counts and record matching
+        run: node --test tests/ai-demo.test.mjs
       - name: Prepare the existing website
         run: |
           mkdir -p site
@@ -28,10 +35,16 @@ jobs:
           cp -R assets mobile site/
           cp favicon.svg site/
           touch site/.nojekyll
-      - name: Refresh real demo posts through Zhihu MCP
+      - name: Validate demo snapshot or refresh through Zhihu MCP
         env:
           ZHIHU_ACCESS_SECRET: ${{ secrets.ZHIHU_ACCESS_SECRET }}
-        run: node scripts/refresh-zhihu-mcp.mjs site/zhihu-search.json
+          REFRESH_AI: ${{ github.event_name == 'workflow_dispatch' && inputs.refresh_ai }}
+        run: |
+          if [ "$REFRESH_AI" = "true" ]; then
+            node scripts/refresh-ai-demo.mjs site/zhihu-search.json
+          else
+            node scripts/refresh-ai-demo.mjs site/zhihu-search.json --reuse-existing
+          fi
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
